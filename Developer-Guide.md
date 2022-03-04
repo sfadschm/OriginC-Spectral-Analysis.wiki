@@ -11,7 +11,7 @@ version is also provided with the releases in the _build_ directory.
 Plugins should be installable in the same way as the main package. I.e.,
 they should be provided as _OriginPro_ packages in the `opx` format.
 
-# File Structure
+## File Structure
 
 In principle, the file and folder structure of the plugin project is up
 to the developer if all references are defined correctly. For packaging,
