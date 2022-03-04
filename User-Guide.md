@@ -286,3 +286,8 @@ method.
 
 Reduces the project's CPU load by deleting (!) all sparklines in the
 project and hiding all windows.
+
+***
+
+Copyright (c) 2017-2022 Alexander Schmitz-Wunderlich, University of Duisburg-Essen.
+
