@@ -1,73 +1,68 @@
-Spectral Analysis with OriginC
-
-# Functionality
+# _Spectral Analysis with OriginC_
 
 **Last Update:** 20.12.2021 (v1.2.0)
 
-This is an *OriginC* library providing several scripts for importing,
+This is an _OriginC_ library providing several scripts for importing,
 handling, and evaluating spectroscopic data. No warranty is given for
 functionality or correctness, please verify all results generated with
 this script manually.
 
-All methods have been tested with *OriginPro 2021-2021b*; older program
+All methods have been tested with _OriginPro 2021-2022_; older program
 versions should be updated anyways.
 
-For extending the packages functionality, see the *Developer Guide* and
-the *Example Plugin* code in the *src* directory.
+For extending the packages functionality, see the [Developer Guide](Developer Guide.md) and
+the _Example Plugin_ code in the _src_ directory.
 
-# Installation
+## Installation
 
-1.  Copy the file *build/Spectral Analysis.opx* to a location on your
-    computer.
+1. Copy the file _build/Spectral Analysis.opx_ to a location on your computer.
 
-2.  Run *OriginPro*.
+2. Run _OriginPro_.
 
-3.  Drag and drop *Spectral Analysis.opx* into *OriginPro*. The
-    installation process will start automatically and add all required
-    files to the *User Folder Workspace*.
+3. Drag and drop _Spectral Analysis.opx_ into _OriginPro_. The installation process will start automatically and add all required files to the _User Folder Workspace_.
 
-    If any errors occur, the script will show a prompt. Please contact
-    the script provider with the displayed error code.
+   If any errors occur, the script will show a prompt. Please contact the script provider with the displayed error code.
 
-4.  All scripts will now be available after each start of *OriginPro*.
+4. All scripts will now be available after each start of _OriginPro_.
 
-# Usage
+## Usage
 
-1.  Open the *Script Window*.
+1. Open the _Script Window_.
 
-    (*Window* → *Script Window* or Shortcut *Alt + Shift + 3*)
+   (_Window_ → _Script Window_ or Shortcut _Alt + Shift + 3_)
 
-2.  Type the name of a script (see *D*) into the window and confirm with
-    > *Enter*.
+2. Type the name of a script (see [Functions](#functions)) into the window and confirm with _Enter_.
 
-    (Each *Enter* inside the *Script Window* will be interpreted as a
-    command call. If the current row does not contain a valid script
-    name, an error will be printed.)
+   (Each _Enter_ inside the _Script Window_ will be interpreted as a
+   command call. If the current row does not contain a valid script
+   name, an error will be printed.)
 
-# Debugging
+## Debugging
 
 If you need to debug the runtime of any function from this library or
-your own, you can use the new *timer(*string *label)* method.
+your own, you can use the new `timer(string label)` method.
 
-1.  Skipping the *label* parameter resets the timer without output:
+1. Skipping the _label_ parameter resets the timer without output:
 
-    *timer()*; (no output)
+       timer();
+       // no output
 
-2.  To generate output, pass a descriptor to the *label* parameter:
+2. To generate output, pass a descriptor to the *label* parameter:
 
-    *timer(*"Transpose Sheet"*)*; (Transpose Sheet: 19 ms)
+       timer("Transpose Sheet");
+       // output: "Transpose Sheet: 19 ms"
 
-# Functions
+## Functions
 
-All callable functions can be looked up in the file *main.c* and do not
-require any parameters to \<\<be passed when calling them.
+All callable functions can be looked up in the file _main.c_ and do not
+require any parameters to be passed when calling them.
 
-Subfunctions are in the header files (*\*.h*) in the corresponding
+Subfunctions are in the header files (_*.h_) in the corresponding
 subfolders. These functions can in principle also be called from the
-*Script Window*, however, in this case the function parameters must be
+_Script Window_, however, in this case the function parameters must be
 passed immediately.
 
-## import
+### import
 
 Automates data import from a variety of sources. The import functions
 for spectra, 3D-maps and XY-λ-I data support pushing header lines to the
