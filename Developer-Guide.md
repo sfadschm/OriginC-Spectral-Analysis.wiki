@@ -56,3 +56,9 @@ classes. Afterwards, all files contained in the current version of the
 package are referenced in the _User Autoload_ folder and compiled and
 linked. This procedure makes the plugin methods available at every start
 of an _OriginPro_ instance.
+
+
+
+***
+
+© Copyright 2019-2022 CodeIgniter Foundation. Last updated on Feb 26, 2022. 
