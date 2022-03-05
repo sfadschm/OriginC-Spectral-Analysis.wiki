@@ -197,16 +197,13 @@ subsequent correction method.
          | The *Reference* mode uses reference spectra connected via a selectable
            user parameter.
          | **Parameters:** *Worksheet*, *Parameter*
-
-
+            
          | The *Median* mode uses the median value of the user defined spectral
            subregion.
          | **Parameters:** *Start*, *Stop*
 
-
          | The *Constant* mode uses a fixed value.
          | **Parameters:** *Value*
-
 
      * - ``Spike Removal``
        - | Automatically removes spikes from the work­sheet. This
