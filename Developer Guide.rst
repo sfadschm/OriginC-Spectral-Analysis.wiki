@@ -1,5 +1,3 @@
-.. include:: <isonum.txt>
-
 *Extending* Spectral Analysis with OriginC
 ==========================================
 
@@ -69,3 +67,5 @@ of an *OriginPro* instance.
 
 Copyright |copy| 2017-2022 Alexander Schmitz-Wunderlich, University of
 Duisburg-Essen.
+
+.. |copy|   unicode:: U+000A9 .. COPYRIGHT SIGN
