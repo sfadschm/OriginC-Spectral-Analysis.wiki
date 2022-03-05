@@ -38,11 +38,18 @@ Usage
 
    (*Window* |rarr| *Script Window* or Shortcut *Alt + Shift + 3*)
 
-2. Type the name of a script (see :ref:`Functions`) into the window and confirm with *Enter*.
+2. Type the name of a script (see `Methods`_) into the window and confirm with *Enter*.
 
    (Each *Enter* inside the *Script Window* will be interpreted as a
    command call. If the current row does not contain a valid script
    name, an error will be printed.)
+
+Extending
+=========
+
+This package can easily be extended by other code modules.
+
+See the `Developer Guide`_ for instructions and example code.
 
 Debugging
 =========
@@ -60,16 +67,15 @@ your own, you can use the ``timer(string *label*)`` method.
        timer(“Transpose Sheet”);
        // output: "Transpose Sheet: 19 ms"
 
-Functions
+Methods
 =========
 
-All callable functions can be looked up in the file ``main.c`` and do not
+All callable methods can be looked up in the file ``main.c`` and do not
 require any parameters to be passed when calling them.
 
-Subfunctions are in the header files (``*.h``) in the corresponding
-subfolders. These functions can in principle also be called from the
-*Script Window*, however, in this case the function parameters must be
-passed immediately.
+Helper methods are in the header files (``*.h``) in the corresponding
+subfolders. They can in principle also be called from the *Script Window*,
+however, in this case the function parameters must be passed immediately.
 
 import
 ------
@@ -367,3 +373,5 @@ Duisburg-Essen.
 
 .. |copy| unicode:: U+000A9 .. COPYRIGHT SIGN
 .. |rarr| unicode:: U+02192 .. RIGHTWARDS ARROW
+
+.. _Developer Guide: Developer Guide
