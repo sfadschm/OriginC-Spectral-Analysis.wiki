@@ -357,7 +357,7 @@ representation (e.g., generate *3D-Map* from *XYZ* columns).
 
      * - ``4D-Linescan``
        - Extracts a line scan along one axis from an imported
-         *XY-|lambda|-I* map (e.g., from *NT-MDT* or *LabView*).
+         XY-|lambda|-I map (e.g., from *NT-MDT* or *LabView*).
 
 interpolate
 ^^^^^^^^^^^
