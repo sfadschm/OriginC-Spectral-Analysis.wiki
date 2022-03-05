@@ -344,4 +344,4 @@ Duisburg-Essen.
 
 .. |copy| unicode:: U+000A9 .. COPYRIGHT SIGN
 .. |nbsp| unicode:: U+000A0 .. NO-BREAK SPACE
-.. |nbsb|  replace:: unicode:: U+000A0
+.. |nbsb| replace:: xxx
