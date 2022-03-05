@@ -317,7 +317,7 @@ Executes simple spectroscopic analytics on the current worksheet.
      * - ``Peak FWHM``
        - Calculates the *full width at half maximum* by finding the
          *Peak Position* *Y*\ :sub:`max` in the given range and iterating to
-         higher and lower *X* values until *Y* is ≤ 0.5 |times| *Y*:sub:`max` in both
+         higher and lower *X* values until *Y* ≤ 0.5 |times| *Y*:sub:`max` in both
          directions.
 
 map
@@ -326,23 +326,35 @@ map
 Transforms the datasets in the currently active worksheet to a different
 representation (e.g., generate *3D-Map* from *XYZ* columns).
 
-.. _parameters-2:
+* **Parameters**
 
-Parameters
-~~~~~~~~~~
+  .. list-table::
+     :widths: 20 80
+     :header-rows: 1
 
-*Method*: Dropdown field to select the data conversion method.
+     * - **Parameter**
+       - **Description**
 
-.. _methods-1:
+     * - ``Method``
+       - Dropdown field to select the data conversion method.
 
-Methods
-~~~~~~~
 
-*XYZ-Data to Matrix*: Transforms a *Z* dataset into an *XYZ*-Map. *XY*
-data can be extracted from the column designations or from user input.
+* **Methods**
 
-*4D-Linescan*: Extracts a line scan along one axis from an imported
-*XY-λ-I m*\ ap (e.g., *NT-MDT*).
+  .. list-table::
+     :widths: 20 80
+     :header-rows: 1
+
+     * - **Method**
+       - **Description**
+
+     * - ``XYZ-Data to Matrix``
+       - Transforms a *Z* dataset into an *XYZ*-Map. *XY*
+         data can be extracted from the column designations or from user input.
+
+     * - ``4D-Linescan``
+       - Extracts a line scan along one axis from an imported
+         *XY-λ-I* map (e.g., from *NT-MDT* or *LabView*).
 
 interpolate
 -----------
@@ -403,6 +415,6 @@ project and hiding all windows.
 Copyright |copy| 2017-2022 Alexander Schmitz-Wunderlich, University of
 Duisburg-Essen.
 
-.. |copy| unicode:: U+000A9 .. COPYRIGHT SIGN
-.. |rarr| unicode:: U+02192 .. RIGHTWARDS ARROW
-.. |times|  unicode:: U+000D7 .. MULTIPLICATION SIGN
+.. |copy|  unicode:: U+000A9 .. COPYRIGHT SIGN
+.. |rarr|  unicode:: U+02192 .. RIGHTWARDS ARROW
+.. |times| unicode:: U+000D7 .. MULTIPLICATION SIGN
