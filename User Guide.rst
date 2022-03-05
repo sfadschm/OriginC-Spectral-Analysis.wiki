@@ -1,75 +1,92 @@
-# Spectral Analysis with OriginC
+.. |nbsp| unicode:: 0xa0
+   :trim:
+
+foo |nbsp| bar
+
+Spectral Analysis with OriginC
+
+Functionality
+=============
 
 **Last Update:** 20.12.2021 (v1.2.0)
 
-This is an _OriginC_ library providing several scripts for importing,
+This is an *OriginC* library providing several scripts for importing,
 handling, and evaluating spectroscopic data. No warranty is given for
 functionality or correctness, please verify all results generated with
 this script manually.
 
-All methods have been tested with _OriginPro 2021-2022_; older program
+All methods have been tested with *OriginPro 2021-2021b*; older program
 versions should be updated anyways.
 
-For extending the packages functionality, see the [Developer Guide](Developer Guide.md) and
-the _Example Plugin_ code in the _src_ directory.
+For extending the packages functionality, see the *Developer Guide* and
+the *Example Plugin* code in the *src* directory.
 
-## Installation
+Installation
+============
 
-1. Copy the file _build/Spectral Analysis.opx_ to a location on your computer.
+1. Copy the file *build/Spectral Analysis.opx* to a location on your
+   computer.
 
-2. Run _OriginPro_.
+2. Run *OriginPro*.
 
-3. Drag and drop _Spectral Analysis.opx_ into _OriginPro_. The installation process will start automatically and add all required files to the _User Folder Workspace_.
+3. Drag and drop *Spectral Analysis.opx* into *OriginPro*. The
+   installation process will start automatically and add all required
+   files to the *User Folder Workspace*.
 
-   If any errors occur, the script will show a prompt. Please contact the script provider with the displayed error code.
+   If any errors occur, the script will show a prompt. Please contact
+   the script provider with the displayed error code.
 
-4. All scripts will now be available after each start of _OriginPro_.
+4. All scripts will now be available after each start of *OriginPro*.
 
-## Usage
+Usage
+=====
 
-1. Open the _Script Window_.
+1. Open the *Script Window*.
 
-   (_Window_ → _Script Window_ or Shortcut _Alt + Shift + 3_)
+   (*Window* → *Script Window* or Shortcut *Alt + Shift + 3*)
 
-2. Type the name of a script (see [Functions](#functions)) into the window and confirm with _Enter_.
+2. Type the name of a script (see *D*) into the window and confirm with
+      *Enter*.
 
-   (Each _Enter_ inside the _Script Window_ will be interpreted as a
+   (Each *Enter* inside the *Script Window* will be interpreted as a
    command call. If the current row does not contain a valid script
    name, an error will be printed.)
 
-## Debugging
+Debugging
+=========
 
 If you need to debug the runtime of any function from this library or
-your own, you can use the new `timer(string label)` method.
+your own, you can use the new *timer(*\ string *label)* method.
 
-1. Skipping the _label_ parameter resets the timer without output:
+1. Skipping the *label* parameter resets the timer without output:
 
-       timer();
-       // no output
+   *timer()*; (no output)
 
 2. To generate output, pass a descriptor to the *label* parameter:
 
-       timer("Transpose Sheet");
-       // output: "Transpose Sheet: 19 ms"
+   *timer(*\ “Transpose Sheet”\ *)*; (Transpose Sheet: 19 ms)
 
-## Functions
+Functions
+=========
 
-All callable functions can be looked up in the file _main.c_ and do not
-require any parameters to be passed when calling them.
+All callable functions can be looked up in the file *main.c* and do not
+require any parameters to <<be passed when calling them.
 
-Subfunctions are in the header files (_*.h_) in the corresponding
+Subfunctions are in the header files (*\*.h*) in the corresponding
 subfolders. These functions can in principle also be called from the
-_Script Window_, however, in this case the function parameters must be
+*Script Window*, however, in this case the function parameters must be
 passed immediately.
 
-### import
+import
+------
 
 Automates data import from a variety of sources. The import functions
 for spectra, 3D-maps and XY-λ-I data support pushing header lines to the
 OriginPro worksheet user parameters with the pseudo-syntax
 *ParamName:{TAB}Value*.
 
-### Parameters
+Parameters
+~~~~~~~~~~
 
 *Target Workbook*: Name of the workbook to append the imported data to.
 If not set, will create a new workbook.
@@ -90,17 +107,18 @@ files except the first.
 *Create Sparklines?*: If checked, creates sparklines for all imported
 data columns. (Use with caution! Creates heavy CPU load!)
 
-### Datatypes
+Datatypes
+~~~~~~~~~
 
 *Spectra Files*: E.g., spectra from *LabSpec* or *UVProbe*. Imported
 file names will be written to the column comments.
 
 *3D-Maps*: E.g., time traces from *LabSpec*, peak maps from *NT-MDT* or
 Raman images generated with the *Raman Tool Set 2.0*. The file structure
-must be *XY-I*... File names are used as worksheet names.
+must be *XY-I*\ … File names are used as worksheet names.
 *XY*-coordinates and other axes are written to the user parameters.
 
-*4D-Maps*: E.g., raw map data from *NT-MDT* (*XY-λ-I*...). File names
+*4D-Maps*: E.g., raw map data from *NT-MDT* (*XY-λ-I*\ …). File names
 are used as worksheet names. *XY*-coordinates are written to the user
 parameters. Note that *NT-MDT* data must be exported from *Image
 Analysis* as a *MATLAB* file (*\*.m*)!
@@ -109,14 +127,16 @@ Analysis* as a *MATLAB* file (*\*.m*)!
 tracking information. Metadata (e.g., *time axis* and *XY*-coordinates)
 are written to the user parameters.
 
-## correct
+correct
+-------
 
 Manipulates all datasets in a selectable worksheet of the active
 workbook. For each selected method, the results are stored in a new
 worksheet, which is then used as the data source worksheet for the
 subsequent correction method.
 
-### Parameters (vary depending on the chosen method)
+Parameters (vary depending on the chosen method)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 *Data Source*: Dropdown field to select the source data worksheet.
 
@@ -127,68 +147,83 @@ in selected methods).
 reference data (in the current worksheet) or connecting the data and
 reference worksheets (only in selected methods).
 
-### Methods (selected via checkboxes in initial dialog)
+* Methods (selected via checkboxes in initial dialog)
 
-*Clean Masked Data*: Clears all cells of the source worksheet that have
-been *masked* (e.g., in a graph window) and fills them with mean values
-(averaging window: 10 data points).
+  .. list-table::
+     :widths: 15 85
+     :header-rows: 1
 
-*Background Subtraction*: Subtracts reference data from all datasets.
+     * - **Parameter**
+       - **Description**
+     * - ``Clean Masked Data``
+       - Clears all cells of the source worksheet that have
+         been *masked* (e.g., in a graph window) and fills them with mean values
+         (averaging window: 10 data points).
 
-The *Reference* mode uses reference spectra connected via a selectable
-user parameter.
+     * - ``Background Subtraction``
+       - Subtracts reference data from all datasets.
 
-[Parameters:]{.ul} *Worksheet*, *Parameter*
+         The *Reference* mode uses reference spectra connected via a selectable
+         user parameter.
+         *Parameters:* *Worksheet*, *Parameter*
 
-The *Median* mode uses the median value of the user defined spectral
-subregion.
+         The *Median* mode uses the median value of the user defined spectral
+         subregion.
+         *Parameter*\ s: *Start*, *Stop*
 
-[Parameter]{.ul}s: *Start*, *Stop*
+         The *Constant* mode uses a fixed value.
+         *Parameter*\ s: *Value*
 
-The *Constant* mode uses a fixed value.
+     * - ``Spike Removal``
+       - Automatically removes spikes from the work­sheet. This
+         method is based on the Whitaker-Hayer algorithm, see `Chemolab
+         2018 <https://dx.doi.org/10.1016/j.chemolab.2018.06.009>`__.
 
-[Parameter]{.ul}s: *Value*
+         *Parameters:* *Z-Threshold*, *Averaging Width*
 
-*Spike Removal*: Automatically removes spikes from the work­sheet. This
-method is based on the Whitaker-Hayer algorithm, see [Chemolab
-2018](https://dx.doi.org/10.1016/j.chemolab.2018.06.009).
+     * - ``Setup Correction``
+       - Applies a setup calibration curve to the source data
+         by division. If no reference user label is selected, this method
+         defaults to the first two columns of the reference worksheet.
 
-[Parameters:]{.ul} *Z-Threshold*, *Averaging Width*
+         *Parameters:* *Worksheet, Parameter*
 
-*Setup Correction*: Applies a setup calibration curve to the source data
-by division. If no reference user label is selected, this method
-defaults to the first two columns of the reference worksheet.
+     * - ``Filter Correction``
+       - Corrects the source data with a set of neutral
+         density filter transmission curves by division. The transmission data of
+         the filters must be absolute values.
 
-[Parameters:]{.ul} *Worksheet, Parameter*
+         *Parameters*: *Worksheet*, *Parameter*
 
-*Filter Correction*: Corrects the source data with a set of neutral
-density filter transmission curves by division. The transmission data of
-the filters must be absolute values.
+     * - ``Integration Time``
+       - Divides all datasets by the integration time
+         provided in a user parameter of the source worksheet. The selected user
+         label must only contain numerical data!
 
-[Parameters]{.ul}: *Worksheet*, *Parameter*
+         *Parameters*: *Parameter*
 
-*Integration Time*: Divides all datasets by the integration time
-provided in a user parameter of the source worksheet. The selected user
-label must only contain numerical data!
+     * - ``Jacobian Transformation``
+       - Performs a Jacobian Transformation to the
+         energy space on all source datasets (Caution! Not to be used for PLE or
+         absorption data.).
 
-[Parameters]{.ul}: *Parameter*
+         *Parameters*: *none*
 
-*Energy Transformation*: Performs a Jacobian Transformation to the
-energy space on all source datasets (Caution! Not to be used for PLE or
-absorption data.).
+     * - ``Data Normalisation``
+       - Normalises all source datasets by dividing them by
+         their respective maximum value.
 
-[Parameters]{.ul}: *none*
+         *Parameters*: *none*
 
-*Data Normalisation*: Normalises all source datasets by dividing them by
-their respective maximum value.
-
-[Parameters]{.ul}: *none*
-
-## analyze
+analyze
+-------
 
 Executes simple spectroscopic analytics on the current worksheet.
 
-### Parameters
+.. _parameters-1:
+
+Parameters
+~~~~~~~~~~
 
 *Dataset Name*: The name that will appear in the long name of the result
 column in the evaluation sheet.
@@ -202,7 +237,7 @@ run of the method.
 *X-Abscissa:* The name of the user label that holds the data
 representing the new *X* values of the evaluation result.
 
-*Y-*Abscissa: See *X-Abscissa*. If set to *none*, ordinates in the
+*Y-*\ Abscissa: See *X-Abscissa*. If set to *none*, ordinates in the
 result sheet will be assigned *Y*, if set to other values, ordinates
 will be assigned *Z* (e.g., for map analysis).
 
@@ -212,7 +247,8 @@ default to the first data row.
 *X Stop Value:* The upper bound of *X* values to evaluate; if *0*, will
 default to the last data row.
 
-### Methods
+Methods
+~~~~~~~
 
 *Peak Position:* Finds the point with the highest *Y* value in the given
 range.
@@ -224,36 +260,49 @@ range.
 *Peak Area:* Summarizes all *Y* values in the given range (pseudo-area)
 
 *Peak FWHM:* Calculates the *full width at half maximum* by finding the
-*Peak Position* *Y*~max~ in the given range and iterating to higher and
-lower *X* values until *Y* is ≤ 0.5∙*Y*~max~ in both directions.
+*Peak Position* *Y*\ :sub:`max` in the given range and iterating to
+higher and lower *X* values until *Y* is ≤ 0.5∙\ *Y*\ :sub:`max` in both
+directions.
 
-## map
+map
+---
 
 Transforms the datasets in the currently active worksheet to a different
 representation (e.g., generate *3D-Map* from *XYZ* columns).
 
-### Parameters
+.. _parameters-2:
+
+Parameters
+~~~~~~~~~~
 
 *Method*: Dropdown field to select the data conversion method.
 
-### Methods
+.. _methods-1:
+
+Methods
+~~~~~~~
 
 *XYZ-Data to Matrix*: Transforms a *Z* dataset into an *XYZ*-Map. *XY*
 data can be extracted from the column designations or from user input.
 
 *4D-Linescan*: Extracts a line scan along one axis from an imported
-*XY-λ-I m*ap (e.g., *NT-MDT*).
+*XY-λ-I m*\ ap (e.g., *NT-MDT*).
 
-## interpolate
+interpolate
+-----------
 
 Interpolates all *XY*-datasets in the currently active worksheet onto a
 new *X*-axis. The new axis must be included in the same worksheet.
 
-### Parameters
+.. _parameters-3:
+
+Parameters
+~~~~~~~~~~
 
 *New X-Axis*: The source column containing the new *X*-axis data.
 
-## peaks
+peaks
+-----
 
 Convenience method for peak fitting that collects a selected column from
 all *PeakProperties\** worksheets in the currently active workbook. The
@@ -262,18 +311,23 @@ data are collected in a new sheet, transposed and some basic statistics
 auto-updated such that adjustments to individual fittings will directly
 be reflected.
 
-### Parameters
+.. _parameters-4:
+
+Parameters
+~~~~~~~~~~
 
 *Name*: The dataset identifier used to name the result sheets.
 
 *Target Column*: The source column from the *PeakProperties* sheet.
 
-## renameWbs
+renameWbs
+---------
 
 Renames the *Short Name* field of all workbooks in the current folder
 based on their *Long Names* (e.g., to enable sorting).
 
-## setLowerBound (*lowerBound* = 0)
+setLowerBound (*lowerBound* = 0)
+--------------------------------
 
 Replaces all values in the active worksheet smaller than *lowerBound*
 with *0*. *lowerBound* defaults to *0* if omitted (all negative data are
@@ -282,11 +336,8 @@ set to *0*).
 Note that the *lowerBound* parameter must be passed when calling the
 method.
 
-## reduce
+reduce
+------
 
-Reduces the project's CPU load by deleting (!) all sparklines in the
+Reduces the project’s CPU load by deleting (!) all sparklines in the
 project and hiding all windows.
-
-***
-
-Copyright (c) 2017-2022 Alexander Schmitz-Wunderlich, University of Duisburg-Essen.
