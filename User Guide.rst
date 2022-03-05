@@ -35,7 +35,7 @@ Usage
 
    (*Window* |rarr| *Script Window* or Shortcut *Alt + Shift + 3*)
 
-2. Type the name of a script (see `Methods`_) into the window and confirm with *Enter*.
+2. Type the name of a script (see `Methods<#methods>`_) into the window and confirm with *Enter*.
 
    (Each *Enter* inside the *Script Window* will be interpreted as a
    command call. If the current row does not contain a valid script
@@ -46,7 +46,7 @@ Extending
 
 This package can easily be extended by other code modules.
 
-See the `Developer Guide <Developer Guide>`_ and the
+See the `Developer Guide<Developer_Guide>`_ and the
 *Example Plugin* code in the *src* directory.
 
 Debugging
