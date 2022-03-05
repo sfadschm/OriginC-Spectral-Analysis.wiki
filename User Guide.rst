@@ -341,3 +341,11 @@ reduce
 
 Reduces the project’s CPU load by deleting (!) all sparklines in the
 project and hiding all windows.
+
+--------------
+
+Copyright |copy| 2017-2022 Alexander Schmitz-Wunderlich, University of
+Duisburg-Essen.
+
+.. |copy|   unicode:: U+000A9 .. COPYRIGHT SIGN
+.. |nbsp|   unicode:: U+000A0 .. NO-BREAK SPACE
