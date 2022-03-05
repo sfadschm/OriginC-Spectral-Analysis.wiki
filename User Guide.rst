@@ -194,57 +194,51 @@ subsequent correction method.
      * - ``Background Subtraction``
        - Subtracts reference data from all datasets.
 
-         The *Reference* mode uses reference spectra connected via a selectable
-         user parameter.
-         **Parameters:** *Worksheet*, *Parameter*
+         | The *Reference* mode uses reference spectra connected via a selectable
+           user parameter.
+         | **Parameters:** *Worksheet*, *Parameter*
 
-         The *Median* mode uses the median value of the user defined spectral
-         subregion.
-         **Parameters:** *Start*, *Stop*
+         | The *Median* mode uses the median value of the user defined spectral
+           subregion.
+         | **Parameters:** *Start*, *Stop*
 
-         The *Constant* mode uses a fixed value.
-         **Parameters:** *Value*
+         | The *Constant* mode uses a fixed value.
+         | **Parameters:** *Value*
 
      * - ``Spike Removal``
-       - Automatically removes spikes from the work­sheet. This
-         method is based on the Whitaker-Hayer algorithm, see `Chemolab
-         2018 <https://dx.doi.org/10.1016/j.chemolab.2018.06.009>`__.
-
-         **Parameters:** *Z-Threshold*, *Averaging Width*
+       - | Automatically removes spikes from the work­sheet. This
+           method is based on the Whitaker-Hayer algorithm, see `Chemolab
+           2018 <https://dx.doi.org/10.1016/j.chemolab.2018.06.009>`__.
+         | **Parameters:** *Z-Threshold*, *Averaging Width*
 
      * - ``Setup Correction``
-       - Applies a setup calibration curve to the source data
-         by division. If no reference user label is selected, this method
-         defaults to the first two columns of the reference worksheet.
-
-         **Parameters:** *Worksheet, Parameter*
+       - | Applies a setup calibration curve to the source data
+           by division. If no reference user label is selected, this method
+           defaults to the first two columns of the reference worksheet.
+         | **Parameters:** *Worksheet, Parameter*
 
      * - ``Filter Correction``
-       - Corrects the source data with a set of neutral
-         density filter transmission curves by division. The transmission data of
-         the filters must be absolute values.
-
-         **Parameters:** *Worksheet*, *Parameter*
+       - | Corrects the source data with a set of neutral
+           density filter transmission curves by division. The transmission data of
+           the filters must be absolute values.
+         | **Parameters:** *Worksheet*, *Parameter*
 
      * - ``Integration Correction``
-       - Divides all datasets by the integration time
-         provided in a user parameter of the source worksheet. The selected user
-         label must only contain numerical data!
-
-         **Parameters:** *Parameter*
+       - | Divides all datasets by the integration time
+           provided in a user parameter of the source worksheet. The selected user
+           label must only contain numerical data!
+         | **Parameters:** *Parameter*
 
      * - ``Jacobian Transformation``
-       - Performs a Jacobian Transformation to the
-         energy space on all source datasets (Caution! Not to be used for PLE or
-         absorption data.).
-
-         **Parameters**: *none*
+       - | Performs a Jacobian Transformation to the
+           energy space on all source datasets (Caution! Not to be used for PLE or
+           absorption data.).
+         | **Parameters**: *none*
 
      * - ``Normalisation``
-       - Normalises all source datasets by dividing them by
-         their respective maximum value.
-
-         **Parameters:** *none*
+       - | Normalises all source datasets by dividing them by
+           their respective maximum value.
+         | **Parameters:** *none*
 
 analyze
 -------
