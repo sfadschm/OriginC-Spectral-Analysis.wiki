@@ -402,16 +402,6 @@ be reflected.
      * - ``Target Column``
        - The source column from the *PeakProperties* sheet.
 
-Miscellaneous
--------------
-
-renameWbs
-^^^^^^^^^
-
-Renames the *Short Name* field of all workbooks in the current folder
-based on their *Long Names* (e.g., to enable sorting in the *Horiba
-Fluoressence* software).
-
 setLowerBound
 ^^^^^^^^^^^^^
 
@@ -433,9 +423,18 @@ with *0*.
        - This parameter must be passed when calling the
          method, there is no user dialog.
 
+Miscellaneous
+-------------
+
+renameWbs
+^^^^^^^^^
+
+Renames the *Short Name* field of all workbooks in the current folder
+based on their *Long Names* (e.g., to enable sorting in the *Horiba
+Fluoressence* software).
 
 reduce
-------
+^^^^^^
 
 Reduces the project’s CPU load by deleting (!) all sparklines in the
 project and hiding all windows.
