@@ -150,10 +150,10 @@ reference worksheets (only in selected methods).
 * Methods (selected via checkboxes in initial dialog)
 
   .. list-table::
-     :widths: 15 85
+     :widths: 20 80
      :header-rows: 1
 
-     * - **Parameter**
+     * - **Method**
        - **Description**
      * - ``Clean Masked Data``
        - Clears all cells of the source worksheet that have
@@ -347,5 +347,6 @@ project and hiding all windows.
 Copyright |copy| 2017-2022 Alexander Schmitz-Wunderlich, University of
 Duisburg-Essen.
 
-.. |copy|   unicode:: U+000A9 .. COPYRIGHT SIGN
-.. |nbsp|   unicode:: U+000A0 .. NO-BREAK SPACE
+.. |copy| unicode:: U+000A9 .. COPYRIGHT SIGN
+.. |nbsp| unicode:: U+000A0 .. NO-BREAK SPACE
+.. |nbsb|  replace:: unicode:: U+000A0
