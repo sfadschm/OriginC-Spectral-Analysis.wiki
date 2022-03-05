@@ -374,4 +374,4 @@ Duisburg-Essen.
 .. |copy| unicode:: U+000A9 .. COPYRIGHT SIGN
 .. |rarr| unicode:: U+02192 .. RIGHTWARDS ARROW
 
-.. _Developer Guide: Developer Guide
+.. _Developer Guide: "Developer Guide"
