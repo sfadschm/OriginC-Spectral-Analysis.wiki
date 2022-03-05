@@ -1,4 +1,4 @@
-# _Spectral Analysis with OriginC_
+# Spectral Analysis with OriginC
 
 **Last Update:** 20.12.2021 (v1.2.0)
 
@@ -69,62 +69,85 @@ for spectra, 3D-maps and XY-λ-I data support pushing header lines to the
 OriginPro worksheet user parameters with the pseudo-syntax
 *ParamName:{TAB}Value*.
 
-* **Parameters**
+### Parameters
 
-   | Parameter Name       | Description |
-   | ---                  | --- |
-   | `Target Workbook`    | Name of the workbook to append the imported data to. If not set, will create a new workbook. |
-   | `Target Worksheet`   | Name of the worksheet to append the imported data to. If not set, will create a new worksheet. |
-   | `Data Type`          | The source type of the data (see *b*). |
-   | `Delimiter`          | The column value delimiter of the source file (usually *Tab*, sometimes *Whitespace*). |
-   | `Dec. Separator`     | The decimal separator of the source file.| 
-   | `Constant X-Axes`    | If checked, removes the *X*-columns of all imported files except the first. |
-   | `Create Sparklines?` | If checked, creates sparklines for all imported data columns. (Use with caution - creates heavy CPU load!) |
+*Target Workbook*: Name of the workbook to append the imported data to.
+If not set, will create a new workbook.
 
-* **Datatypes**
+*Target Worksheet*: Name of the worksheet to append the imported data
+to. If not set, will create a new worksheet.
 
-   | Data Type       | Description |
-   | ---             | --- |
-   | `Spectra&nbsp;Files` | E.g., spectra from *LabSpec* or *UVProbe*. Imported file names will be written to the column comments. |
-   | `3D-Maps`       | E.g., time traces from *LabSpec*, peak maps from *NT-MDT* or Raman images generated with the *Raman Tool Set 2.0*. The file structure must be *XY-I*... File names are used as worksheet names. *XY*-coordinates and other axes are written to the user parameters.
-   | `4D-Maps`       | E.g., raw map data from *NT-MDT* (*XY-λ-I*...). File names are used as worksheet names. *XY*-coordinates are written to the user parameters. Note that *NT-MDT* data must be exported from *Image Analysis* as a *MATLAB* file (*\*.m*)! |
-   | `Tracks`        | XML-Files generated via *ImageJ TrackMate* containing particle tracking information. Metadata (e.g., *time axis* and *XY*-coordinates) are written to the user parameters. |
+*Data Type*: The source type of the data (see *b*).
 
-### correct
+*Delimiter*: The column value delimiter of the source file (usually
+*Tab*, sometimes *Whitespace*).
+
+*Dec. Separator*: The decimal separator of the source file.
+
+*Constant X-Axes*: If checked, removes the *X*-columns of all imported
+files except the first.
+
+*Create Sparklines?*: If checked, creates sparklines for all imported
+data columns. (Use with caution! Creates heavy CPU load!)
+
+### Datatypes
+
+*Spectra Files*: E.g., spectra from *LabSpec* or *UVProbe*. Imported
+file names will be written to the column comments.
+
+*3D-Maps*: E.g., time traces from *LabSpec*, peak maps from *NT-MDT* or
+Raman images generated with the *Raman Tool Set 2.0*. The file structure
+must be *XY-I*... File names are used as worksheet names.
+*XY*-coordinates and other axes are written to the user parameters.
+
+*4D-Maps*: E.g., raw map data from *NT-MDT* (*XY-λ-I*...). File names
+are used as worksheet names. *XY*-coordinates are written to the user
+parameters. Note that *NT-MDT* data must be exported from *Image
+Analysis* as a *MATLAB* file (*\*.m*)!
+
+*Tracks*: XML-Files generated via *ImageJ TrackMate* containing particle
+tracking information. Metadata (e.g., *time axis* and *XY*-coordinates)
+are written to the user parameters.
+
+## correct
 
 Manipulates all datasets in a selectable worksheet of the active
 workbook. For each selected method, the results are stored in a new
 worksheet, which is then used as the data source worksheet for the
 subsequent correction method.
 
-* Parameters (vary depending on the chosen method)
+### Parameters (vary depending on the chosen method)
 
-   | Parameter Name | Description |
-   | ---            | --- |
-   | `Data Source`  | Dropdown field to select the source data worksheet. |
-   | `Worksheet`    | Dropdown field to select the reference data worksheet (only in selected methods). |
-   | `Parameter`    | Dropdown field to select the user parameter containing the reference data (in the current worksheet) or connecting the data and reference worksheets (only in selected methods). |
+*Data Source*: Dropdown field to select the source data worksheet.
 
-* Methods (selected via checkboxes in initial dialog)
+*Worksheet*: Dropdown field to select the reference data worksheet (only
+in selected methods).
 
-   | Method Name       | Description |
-   | ---                  | --- |
+*Parameter*: Dropdown field to select the user parameter containing the
+reference data (in the current worksheet) or connecting the data and
+reference worksheets (only in selected methods).
 
-   | `Clean Masked Data` | Clears all cells of the source worksheet that have been *masked* (e.g., in a graph window) and fills them with mean values
-(averaging window: 10 data points). | 
-   | Background Subtraction`| Subtracts reference data from all datasets.
+### Methods (selected via checkboxes in initial dialog)
 
-                              The *Reference* mode uses reference spectra connected via a selectable user parameter.
+*Clean Masked Data*: Clears all cells of the source worksheet that have
+been *masked* (e.g., in a graph window) and fills them with mean values
+(averaging window: 10 data points).
 
-                              **Parameters:** *Worksheet*, *Parameter*
+*Background Subtraction*: Subtracts reference data from all datasets.
 
-                              The *Median* mode uses the median value of the user defined spectral subregion.
+The *Reference* mode uses reference spectra connected via a selectable
+user parameter.
 
-                              **Parameters:** *Start*, *Stop*
+[Parameters:]{.ul} *Worksheet*, *Parameter*
 
-                              The *Constant* mode uses a fixed value.
+The *Median* mode uses the median value of the user defined spectral
+subregion.
 
-                              **Parameters:** *Value* |
+[Parameter]{.ul}s: *Start*, *Stop*
+
+The *Constant* mode uses a fixed value.
+
+[Parameter]{.ul}s: *Value*
 
 *Spike Removal*: Automatically removes spikes from the work­sheet. This
 method is based on the Whitaker-Hayer algorithm, see [Chemolab
@@ -202,7 +225,7 @@ range.
 
 *Peak FWHM:* Calculates the *full width at half maximum* by finding the
 *Peak Position* *Y*~max~ in the given range and iterating to higher and
-lower *X* values until *Y* is ≤ 0.5∙*Y*~max~ in both directions.
+lower *X* values until *Y* is ≤ 0.5∙*Y*~max~ in both directions.
 
 ## map
 
@@ -250,7 +273,7 @@ be reflected.
 Renames the *Short Name* field of all workbooks in the current folder
 based on their *Long Names* (e.g., to enable sorting).
 
-## setLowerBound (*lowerBound* = 0)
+## setLowerBound (*lowerBound* = 0)
 
 Replaces all values in the active worksheet smaller than *lowerBound*
 with *0*. *lowerBound* defaults to *0* if omitted (all negative data are
@@ -267,4 +290,3 @@ project and hiding all windows.
 ***
 
 Copyright (c) 2017-2022 Alexander Schmitz-Wunderlich, University of Duisburg-Essen.
-

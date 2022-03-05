@@ -1,4 +1,4 @@
-# Extending _Spectral Analysis with OriginC_
+# _Extending_ Spectral Analysis with OriginC
 
 **Last Update:** 13.09.2021 (v1.2.0)
 
@@ -22,7 +22,7 @@ As all source files will be copied to the _User File Folder_ during
 install, not providing a parent directory will create a mess and can
 espacially lead to problems with ambiguous `include` calls.
 
-# Referencing
+## Referencing
 
 When referencing methods or functions of the main package, the relative
 path from the plugin directory must be given. E.g., if the plugin
@@ -31,7 +31,7 @@ included like this:
 
     #include "..\Spectral Analysis\headers\lang.h"
 
-# Building
+## Building
 
 After creating the plugin files, the plugin can be packaged via the
 _OriginPro Package Manager_ in the _Tools_ menu. Pay attention to
@@ -41,7 +41,7 @@ with the main package can be opened as a starting point. In the _after
 installation_ dialog, the install script of the plugin should be
 executed.
 
-# Installation
+## Installation
 
 Each plugin should be provided with an installation file, e.g.,
 `install.ogs` in the _Example Plugin_. This script will make the plugin
@@ -57,8 +57,6 @@ package are referenced in the _User Autoload_ folder and compiled and
 linked. This procedure makes the plugin methods available at every start
 of an _OriginPro_ instance.
 
-
-
 ***
 
-© Copyright 2019-2022 CodeIgniter Foundation. Last updated on Feb 26, 2022. 
+Copyright (c) 2017-2022 Alexander Schmitz-Wunderlich, University of Duisburg-Essen.
