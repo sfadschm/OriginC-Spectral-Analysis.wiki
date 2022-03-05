@@ -1,6 +1,4 @@
 Spectral Analysis with OriginC
-
-Functionality
 =============
 
 **Last Update:** 20.12.2021 (v1.2.0)
@@ -13,18 +11,18 @@ this script manually.
 All methods have been tested with *OriginPro 2021-2021b*; older program
 versions should be updated anyways.
 
-For extending the packages functionality, see the *Developer Guide* and
-the *Example Plugin* code in the *src* directory.
+For extending the packages functionality, see the `Developer Guide 
+<Developer Guide>`__ and the *Example Plugin* code in the *src* directory.
 
 Installation
 ============
 
-1. Copy the file *build/Spectral Analysis.opx* to a location on your
+1. Copy the file ``build/Spectral Analysis.opx`` to a location on your
    computer.
 
 2. Run *OriginPro*.
 
-3. Drag and drop *Spectral Analysis.opx* into *OriginPro*. The
+3. Drag and drop ``Spectral Analysis.opx`` into *OriginPro*. The
    installation process will start automatically and add all required
    files to the *User Folder Workspace*.
 
@@ -38,7 +36,7 @@ Usage
 
 1. Open the *Script Window*.
 
-   (*Window* → *Script Window* or Shortcut *Alt + Shift + 3*)
+   (*Window* |rarr| *Script Window* or Shortcut *Alt + Shift + 3*)
 
 2. Type the name of a script (see *D*) into the window and confirm with
       *Enter*.
@@ -53,21 +51,23 @@ Debugging
 If you need to debug the runtime of any function from this library or
 your own, you can use the new *timer(*\ string *label)* method.
 
-1. Skipping the *label* parameter resets the timer without output:
+1. Skipping the *label* parameter resets the timer without output::
 
-   *timer()*; (no output)
+       timer();
+       // no output
 
-2. To generate output, pass a descriptor to the *label* parameter:
+2. To generate output, pass a descriptor to the *label* parameter::
 
-   *timer(*\ “Transpose Sheet”\ *)*; (Transpose Sheet: 19 ms)
+       timer(“Transpose Sheet”);
+       // output: "Transpose Sheet: 19 ms"
 
 Functions
 =========
 
-All callable functions can be looked up in the file *main.c* and do not
-require any parameters to <<be passed when calling them.
+All callable functions can be looked up in the file ``main.c`` and do not
+require any parameters to be passed when calling them.
 
-Subfunctions are in the header files (*\*.h*) in the corresponding
+Subfunctions are in the header files (``*.h``) in the corresponding
 subfolders. These functions can in principle also be called from the
 *Script Window*, however, in this case the function parameters must be
 passed immediately.
@@ -76,51 +76,74 @@ import
 ------
 
 Automates data import from a variety of sources. The import functions
-for spectra, 3D-maps and XY-λ-I data support pushing header lines to the
+for spectra, 3D-maps and *XY-λ-I* data support pushing header lines to the
 OriginPro worksheet user parameters with the pseudo-syntax
 *ParamName:{TAB}Value*.
 
-Parameters
-~~~~~~~~~~
+* **Parameters**
 
-*Target Workbook*: Name of the workbook to append the imported data to.
-If not set, will create a new workbook.
+  .. list-table::
+     :widths: 20 80
+     :header-rows: 1
 
-*Target Worksheet*: Name of the worksheet to append the imported data
-to. If not set, will create a new worksheet.
+     * - **Parameter**
+       - **Description**
 
-*Data Type*: The source type of the data (see *b*).
+     * - ``Target Workbook``
+       - Name of the workbook to append the imported data to.
+         If not set, will create a new workbook.
 
-*Delimiter*: The column value delimiter of the source file (usually
-*Tab*, sometimes *Whitespace*).
+     * - ``Target Worksheet``
+       - Name of the worksheet to append the imported data
+         to. If not set, will create a new worksheet.
 
-*Dec. Separator*: The decimal separator of the source file.
+     * - ``Data Type``
+       - The source type of the data (see *b*).
 
-*Constant X-Axes*: If checked, removes the *X*-columns of all imported
-files except the first.
+     * - ``Delimiter``
+       - The column value delimiter of the source file (usually
+         *Tab*, sometimes *Whitespace*).
 
-*Create Sparklines?*: If checked, creates sparklines for all imported
-data columns. (Use with caution! Creates heavy CPU load!)
+     * - ``Dec. Separator``
+       - The decimal separator of the source file.
 
-Datatypes
-~~~~~~~~~
+     * - ``Constant X-Axes``
+       - If checked, removes the *X*-columns of all imported
+         files except the first.
 
-*Spectra Files*: E.g., spectra from *LabSpec* or *UVProbe*. Imported
-file names will be written to the column comments.
+     * - ``Create Sparklines?``
+       - If checked, creates sparklines for all imported
+         data columns. (Use with caution! Creates heavy CPU load!)
 
-*3D-Maps*: E.g., time traces from *LabSpec*, peak maps from *NT-MDT* or
-Raman images generated with the *Raman Tool Set 2.0*. The file structure
-must be *XY-I*\ … File names are used as worksheet names.
-*XY*-coordinates and other axes are written to the user parameters.
+* **Datatypes**
 
-*4D-Maps*: E.g., raw map data from *NT-MDT* (*XY-λ-I*\ …). File names
-are used as worksheet names. *XY*-coordinates are written to the user
-parameters. Note that *NT-MDT* data must be exported from *Image
-Analysis* as a *MATLAB* file (*\*.m*)!
+  .. list-table::
+     :widths: 20 80
+     :header-rows: 1
 
-*Tracks*: XML-Files generated via *ImageJ TrackMate* containing particle
-tracking information. Metadata (e.g., *time axis* and *XY*-coordinates)
-are written to the user parameters.
+     * - **Data Type**
+       - **Description**
+
+     * - ``Spectra Files``
+       - E.g., spectra from *LabSpec* or *UVProbe*. Imported
+         file names will be written to the column comments.
+
+     * - ``3D-Maps``
+       - E.g., time traces from *LabSpec*, peak maps from *NT-MDT* or
+         Raman images generated with the *Raman Tool Set 2.0*. The file structure
+         must be *XY-I*\ … File names are used as worksheet names.
+         *XY*-coordinates and other axes are written to the user parameters.
+
+     * - ``4D-Maps``
+       - E.g., raw map data from *NT-MDT* (*XY-λ-I*\ …). File names
+         are used as worksheet names. *XY*-coordinates are written to the user
+         parameters. Note that *NT-MDT* data must be exported from *Image
+         Analysis* as a *MATLAB* file (*\*.m*)!
+
+     * - ``Tracks``
+       - XML-Files generated via *ImageJ TrackMate* containing particle
+         tracking information. Metadata (e.g., *time axis* and *XY*-coordinates)
+         are written to the user parameters.
 
 correct
 -------
@@ -150,6 +173,7 @@ reference worksheets (only in selected methods).
 
      * - **Method**
        - **Description**
+
      * - ``Clean Masked Data``
        - Clears all cells of the source worksheet that have
          been *masked* (e.g., in a graph window) and fills them with mean values
@@ -343,4 +367,4 @@ Copyright |copy| 2017-2022 Alexander Schmitz-Wunderlich, University of
 Duisburg-Essen.
 
 .. |copy| unicode:: U+000A9 .. COPYRIGHT SIGN
-.. |nbsb| replace:: xxx
+.. |rarr| unicode:: U+02192 .. RIGHTWARDS ARROW
