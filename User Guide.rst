@@ -155,7 +155,7 @@ reference worksheets (only in selected methods).
          been *masked* (e.g., in a graph window) and fills them with mean values
          (averaging window: 10 data points).
 
-     * - ``Background Subtraction``
+     * - ``Background |nbsb| Subtraction``
        - Subtracts reference data from all datasets.
 
          The *Reference* mode uses reference spectra connected via a selectable
