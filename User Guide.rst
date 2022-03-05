@@ -156,19 +156,28 @@ workbook. For each selected method, the results are stored in a new
 worksheet, which is then used as the data source worksheet for the
 subsequent correction method.
 
-Parameters (vary depending on the chosen method)
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+* **Parameters** (vary depending on the chosen method)
 
-*Data Source*: Dropdown field to select the source data worksheet.
+  .. list-table::
+     :widths: 20 80
+     :header-rows: 1
 
-*Worksheet*: Dropdown field to select the reference data worksheet (only
-in selected methods).
+     * - **Parameter**
+       - **Description**
 
-*Parameter*: Dropdown field to select the user parameter containing the
-reference data (in the current worksheet) or connecting the data and
-reference worksheets (only in selected methods).
+     * - ``Data Source``
+       - Dropdown field to select the source data worksheet.
 
-* Methods (selected via checkboxes in initial dialog)
+     * - ``Worksheet``
+       - Dropdown field to select the reference data worksheet (only
+         in selected methods).
+
+     * - ``Parameter``
+       - Dropdown field to select the user parameter containing the
+         reference data (in the current worksheet) or connecting the data and
+         reference worksheets (only in selected methods).
+
+* **Methods** (selected via checkboxes in initial dialog)
 
   .. list-table::
      :widths: 20 80
@@ -177,65 +186,65 @@ reference worksheets (only in selected methods).
      * - **Method**
        - **Description**
 
-     * - ``Clean Masked Data``
+     * - ``Masked Data Removal``
        - Clears all cells of the source worksheet that have
          been *masked* (e.g., in a graph window) and fills them with mean values
          (averaging window: 10 data points).
 
-     * - ``Background |nbsb| Subtraction``
+     * - ``Background Subtraction``
        - Subtracts reference data from all datasets.
 
          The *Reference* mode uses reference spectra connected via a selectable
          user parameter.
-         *Parameters:* *Worksheet*, *Parameter*
+         **Parameters:** *Worksheet*, *Parameter*
 
          The *Median* mode uses the median value of the user defined spectral
          subregion.
-         *Parameter*\ s: *Start*, *Stop*
+         **Parameters:** *Start*, *Stop*
 
          The *Constant* mode uses a fixed value.
-         *Parameter*\ s: *Value*
+         **Parameters:** *Value*
 
      * - ``Spike Removal``
        - Automatically removes spikes from the work­sheet. This
          method is based on the Whitaker-Hayer algorithm, see `Chemolab
          2018 <https://dx.doi.org/10.1016/j.chemolab.2018.06.009>`__.
 
-         *Parameters:* *Z-Threshold*, *Averaging Width*
+         **Parameters:** *Z-Threshold*, *Averaging Width*
 
      * - ``Setup Correction``
        - Applies a setup calibration curve to the source data
          by division. If no reference user label is selected, this method
          defaults to the first two columns of the reference worksheet.
 
-         *Parameters:* *Worksheet, Parameter*
+         **Parameters:** *Worksheet, Parameter*
 
      * - ``Filter Correction``
        - Corrects the source data with a set of neutral
          density filter transmission curves by division. The transmission data of
          the filters must be absolute values.
 
-         *Parameters*: *Worksheet*, *Parameter*
+         **Parameters:** *Worksheet*, *Parameter*
 
-     * - ``Integration Time``
+     * - ``Integration Correction``
        - Divides all datasets by the integration time
          provided in a user parameter of the source worksheet. The selected user
          label must only contain numerical data!
 
-         *Parameters*: *Parameter*
+         **Parameters:** *Parameter*
 
      * - ``Jacobian Transformation``
        - Performs a Jacobian Transformation to the
          energy space on all source datasets (Caution! Not to be used for PLE or
          absorption data.).
 
-         *Parameters*: *none*
+         **Parameters**: *none*
 
-     * - ``Data Normalisation``
+     * - ``Normalisation``
        - Normalises all source datasets by dividing them by
          their respective maximum value.
 
-         *Parameters*: *none*
+         **Parameters:** *none*
 
 analyze
 -------
