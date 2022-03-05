@@ -330,7 +330,6 @@ representation (e.g., generate *3D-Map* from *XYZ* columns).
 
   .. list-table::
      :widths: 20 80
-     :width: 100
      :header-rows: 1
 
      * - **Parameter**
@@ -363,12 +362,17 @@ interpolate
 Interpolates all *XY*-datasets in the currently active worksheet onto a
 new *X*-axis. The new axis must be included in the same worksheet.
 
-.. _parameters-3:
+* **Parameters**
 
-Parameters
-~~~~~~~~~~
+  .. list-table::
+     :widths: 20 80
+     :header-rows: 1
 
-*New X-Axis*: The source column containing the new *X*-axis data.
+     * - **Parameter**
+       - **Description**
+
+     * - ``New X-Axis``
+       - The source column containing the new *X*-axis data.
 
 peaks
 -----
@@ -380,20 +384,27 @@ data are collected in a new sheet, transposed and some basic statistics
 auto-updated such that adjustments to individual fittings will directly
 be reflected.
 
-.. _parameters-4:
+* **Parameters**
 
-Parameters
-~~~~~~~~~~
+  .. list-table::
+     :widths: 20 80
+     :header-rows: 1
 
-*Name*: The dataset identifier used to name the result sheets.
+     * - **Parameter**
+       - **Description**
 
-*Target Column*: The source column from the *PeakProperties* sheet.
+     * - ``Name``
+       - The dataset identifier used to name the result sheets.
+
+     * - ``Target Column``
+       - The source column from the *PeakProperties* sheet.
 
 renameWbs
 ---------
 
 Renames the *Short Name* field of all workbooks in the current folder
-based on their *Long Names* (e.g., to enable sorting).
+based on their *Long Names* (e.g., to enable sorting in the *Horiba
+Fluoressence* software).
 
 setLowerBound (*lowerBound* = 0)
 --------------------------------
@@ -402,8 +413,8 @@ Replaces all values in the active worksheet smaller than *lowerBound*
 with *0*. *lowerBound* defaults to *0* if omitted (all negative data are
 set to *0*).
 
-Note that the *lowerBound* parameter must be passed when calling the
-method.
+.. note:: The *lowerBound* parameter must be passed when calling the
+          method, there is no user dialog.
 
 reduce
 ------
