@@ -62,7 +62,7 @@ your own, you can use the ``timer(string *label*)`` method.
 
 2. To generate output, pass a descriptor to the *label* parameter::
 
-       timer(“Transpose Sheet”);
+       timer("Transpose Sheet");
        // output: "Transpose Sheet: 19 ms"
 
 Methods
@@ -82,7 +82,7 @@ import
 ^^^^^^
 
 Automates data import from a variety of sources. The import functions
-for spectra, 3D-maps and *XY-λ-I* data support pushing header lines to the
+for spectra, 3D-maps and XY-|lambda|-I data support pushing header lines to the
 OriginPro worksheet user parameters with the pseudo-syntax
 *ParamName:{TAB}Value*.
 
@@ -137,11 +137,11 @@ OriginPro worksheet user parameters with the pseudo-syntax
      * - ``3D-Maps``
        - E.g., time traces from *LabSpec*, peak maps from *NT-MDT* or
          Raman images generated with the *Raman Tool Set 2.0*. The file structure
-         must be *XY-I*\ … File names are used as worksheet names.
+         must be *XY-I* ... File names are used as worksheet names.
          *XY*-coordinates and other axes are written to the user parameters.
 
      * - ``4D-Maps``
-       - E.g., raw map data from *NT-MDT* (*XY-λ-I*\ …). File names
+       - E.g., raw map data from *NT-MDT* (XY-|lambda|-I ...). File names
          are used as worksheet names. *XY*-coordinates are written to the user
          parameters. Note that *NT-MDT* data must be exported from *Image
          Analysis* as a *MATLAB* file (*\*.m*)!
@@ -212,7 +212,7 @@ subsequent correction method.
          **Parameters:** *Value*
 
      * - ``Spike Removal``
-       - Automatically removes spikes from the work­sheet. This
+       - Automatically removes spikes from the worksheet. This
          method is based on the Whitaker-Hayer algorithm, see `Chemolab
          2018 <https://dx.doi.org/10.1016/j.chemolab.2018.06.009>`__.
 
@@ -320,7 +320,7 @@ Executes simple spectroscopic analytics on the current worksheet.
      * - ``Peak FWHM``
        - Calculates the *full width at half maximum* by finding the
          *Peak Position* *Y*\ :sub:`max` in the given range and iterating to
-         higher and lower *X* values until *Y* ≤ 0.5 |times| *Y*:sub:`max` in both
+         higher and lower *X* values until *Y* |lteq| 0.5 |times| *Y*:sub:`max` in both
          directions.
 
 map
@@ -357,7 +357,7 @@ representation (e.g., generate *3D-Map* from *XYZ* columns).
 
      * - ``4D-Linescan``
        - Extracts a line scan along one axis from an imported
-         *XY-λ-I* map (e.g., from *NT-MDT* or *LabView*).
+         *XY-|lambda|-I* map (e.g., from *NT-MDT* or *LabView*).
 
 interpolate
 ^^^^^^^^^^^
@@ -436,7 +436,7 @@ Fluoressence* software).
 reduce
 ^^^^^^
 
-Reduces the project’s CPU load by deleting (!) all sparklines in the
+Reduces the project's CPU load by deleting (!) all sparklines in the
 project and hiding all windows.
 
 --------------
@@ -444,6 +444,8 @@ project and hiding all windows.
 Copyright |copy| 2017-2022 Alexander Schmitz-Wunderlich, University of
 Duisburg-Essen.
 
-.. |copy|  unicode:: U+000A9 .. COPYRIGHT SIGN
-.. |rarr|  unicode:: U+02192 .. RIGHTWARDS ARROW
-.. |times| unicode:: U+000D7 .. MULTIPLICATION SIGN
+.. |copy|   unicode:: U+000A9 .. COPYRIGHT SIGN
+.. |rarr|   unicode:: U+02192 .. RIGHTWARDS ARROW
+.. |times|  unicode:: U+000D7 .. MULTIPLICATION SIGN
+.. |lambda| unicode:: U+003BB .. GREEK SMALL LAMBDA
+.. |lteq|   unicode:: U+02264 .. LESS THAN OR EQUAL
