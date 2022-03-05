@@ -198,8 +198,8 @@ subsequent correction method.
            user parameter.
          | **Parameters:** *Worksheet*, *Parameter*
 
-         | The *Median* mode uses the median value of the user defined spectral
-           subregion.
+         The *Median* mode uses the median value of the user defined spectral
+         subregion.
          | **Parameters:** *Start*, *Stop*
 
          | The *Constant* mode uses a fixed value.
