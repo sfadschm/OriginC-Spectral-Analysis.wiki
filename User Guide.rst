@@ -11,9 +11,6 @@ this script manually.
 All methods have been tested with *OriginPro 2021-2021b*; older program
 versions should be updated anyways.
 
-For extending the packages functionality, see the `Developer Guide 
-<Developer Guide>`__ and the *Example Plugin* code in the *src* directory.
-
 Installation
 ============
 
@@ -49,7 +46,8 @@ Extending
 
 This package can easily be extended by other code modules.
 
-See the `Developer Guide`_ for instructions and example code.
+See the `Developer Guide <Developer Guide>`_ and the
+*Example Plugin* code in the *src* directory.
 
 Debugging
 =========
