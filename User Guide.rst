@@ -330,6 +330,7 @@ representation (e.g., generate *3D-Map* from *XYZ* columns).
 
   .. list-table::
      :widths: 20 80
+     :width: 100
      :header-rows: 1
 
      * - **Parameter**
