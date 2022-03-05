@@ -410,11 +410,23 @@ setLowerBound (*lowerBound* = 0)
 --------------------------------
 
 Replaces all values in the active worksheet smaller than *lowerBound*
-with *0*. *lowerBound* defaults to *0* if omitted (all negative data are
-set to *0*).
+with *0*.
 
-.. note:: The *lowerBound* parameter must be passed when calling the
-          method, there is no user dialog.
+*lowerBound* defaults to *0* if omitted (all negative data are set to *0*).
+
+* **Parameters**
+
+  .. list-table::
+     :widths: 20 80
+     :header-rows: 1
+
+     * - **Parameter**
+       - **Description**
+
+     * - ``lowerBound (0)``
+       - This parameter must be passed when calling the
+         method, there is no user dialog.
+
 
 reduce
 ------
