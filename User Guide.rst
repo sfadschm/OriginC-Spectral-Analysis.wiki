@@ -75,8 +75,11 @@ Helper methods are in the header files (``*.h``) in the corresponding
 subfolders. They can in principle also be called from the *Script Window*,
 however, in this case the function parameters must be passed immediately.
 
+Data Handling
+-------------
+
 import
-------
+^^^^^^
 
 Automates data import from a variety of sources. The import functions
 for spectra, 3D-maps and *XY-λ-I* data support pushing header lines to the
@@ -149,7 +152,7 @@ OriginPro worksheet user parameters with the pseudo-syntax
          are written to the user parameters.
 
 correct
--------
+^^^^^^^
 
 Manipulates all datasets in a selectable worksheet of the active
 workbook. For each selected method, the results are stored in a new
@@ -250,7 +253,7 @@ subsequent correction method.
          **Parameters:** *none*
 
 analyze
--------
+^^^^^^^
 
 Executes simple spectroscopic analytics on the current worksheet.
 
@@ -321,7 +324,7 @@ Executes simple spectroscopic analytics on the current worksheet.
          directions.
 
 map
----
+^^^
 
 Transforms the datasets in the currently active worksheet to a different
 representation (e.g., generate *3D-Map* from *XYZ* columns).
@@ -357,7 +360,7 @@ representation (e.g., generate *3D-Map* from *XYZ* columns).
          *XY-λ-I* map (e.g., from *NT-MDT* or *LabView*).
 
 interpolate
------------
+^^^^^^^^^^^
 
 Interpolates all *XY*-datasets in the currently active worksheet onto a
 new *X*-axis. The new axis must be included in the same worksheet.
@@ -375,7 +378,7 @@ new *X*-axis. The new axis must be included in the same worksheet.
        - The source column containing the new *X*-axis data.
 
 peaks
------
+^^^^^
 
 Convenience method for peak fitting that collects a selected column from
 all *PeakProperties\** worksheets in the currently active workbook. The
@@ -399,15 +402,18 @@ be reflected.
      * - ``Target Column``
        - The source column from the *PeakProperties* sheet.
 
+Miscellaneous
+-------------
+
 renameWbs
----------
+^^^^^^^^^
 
 Renames the *Short Name* field of all workbooks in the current folder
 based on their *Long Names* (e.g., to enable sorting in the *Horiba
 Fluoressence* software).
 
-setLowerBound (*lowerBound* = 0)
---------------------------------
+setLowerBound
+^^^^^^^^^^^^^
 
 Replaces all values in the active worksheet smaller than *lowerBound*
 with *0*.
