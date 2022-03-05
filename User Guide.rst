@@ -233,17 +233,20 @@ subsequent correction method.
        - Divides all datasets by the integration time
          provided in a user parameter of the source worksheet. The selected user
          label must only contain numerical data!
+
          **Parameters:** *Parameter*
 
      * - ``Jacobian Transformation``
        - Performs a Jacobian Transformation to the
          energy space on all source datasets (Caution! Not to be used for PLE or
          absorption data.).
+
          **Parameters**: *none*
 
      * - ``Normalisation``
        - Normalises all source datasets by dividing them by
          their respective maximum value.
+
          **Parameters:** *none*
 
 analyze
@@ -251,49 +254,71 @@ analyze
 
 Executes simple spectroscopic analytics on the current worksheet.
 
-.. _parameters-1:
+* **Parameters**
 
-Parameters
-~~~~~~~~~~
+  .. list-table::
+     :widths: 20 80
+     :header-rows: 1
 
-*Dataset Name*: The name that will appear in the long name of the result
-column in the evaluation sheet.
+     * - **Parameter**
+       - **Description**
 
-*Method*: The mathematical evaluation method to apply to the data.
+     * - ``Dataset Name``
+       - The name that will appear in the long name of the result
+         column in the evaluation sheet.
 
-*Skip Abscissae*? If checked, does not generate new abscissa in the
-result sheet, e.g., if they have already been generated with the last
-run of the method.
+     * - ``Method``
+       - The mathematical evaluation method to apply to the data.
 
-*X-Abscissa:* The name of the user label that holds the data
-representing the new *X* values of the evaluation result.
+     * - ``Skip Abscissae?``
+       - If checked, does not generate new abscissa in the
+         result sheet, e.g., if they have already been generated with the last
+         run of the method.
 
-*Y-*\ Abscissa: See *X-Abscissa*. If set to *none*, ordinates in the
-result sheet will be assigned *Y*, if set to other values, ordinates
-will be assigned *Z* (e.g., for map analysis).
+     * - ``X-Abscissa``
+       - The name of the user label that holds the data
+         representing the new *X* values of the evaluation result.
 
-*X Start Value:* The lower bound of *X* values to evaluate; if *0*, will
-default to the first data row.
+     * - ``Y-Abscissa``
+       - See ``X-Abscissa``. If set to *none*, values in the
+         result sheet will be assigned *Y*, if set, values
+         will be assigned *Z* (e.g., for map analysis).
 
-*X Stop Value:* The upper bound of *X* values to evaluate; if *0*, will
-default to the last data row.
+     * - ``X Start Value``
+       - The lower bound of *X* values to evaluate; if *0*, will
+         default to the first data row.
 
-Methods
-~~~~~~~
+     * - ``X Stop Value``
+       - The upper bound of *X* values to evaluate; if *0*, will
+         default to the last data row.
 
-*Peak Position:* Finds the point with the highest *Y* value in the given
-range.
+* **Methods**
 
-*Mass Centre:* Calculates the centroid in the given range.
+  .. list-table::
+     :widths: 20 80
+     :header-rows: 1
 
-*Peak Intensity:* Returns the highest *Y* value in the given range.
+     * - **Method**
+       - **Description**
 
-*Peak Area:* Summarizes all *Y* values in the given range (pseudo-area)
+     * - ``Peak Position``
+       - Finds the point with the highest *Y* value in the given
+         range.
 
-*Peak FWHM:* Calculates the *full width at half maximum* by finding the
-*Peak Position* *Y*\ :sub:`max` in the given range and iterating to
-higher and lower *X* values until *Y* is ≤ 0.5∙\ *Y*\ :sub:`max` in both
-directions.
+     * - ``Mass Centre``
+       - Calculates the centroid in the given range.
+
+     * - ``Peak Intensity``
+       - Returns the highest *Y* value in the given range.
+
+     * - ``Peak Area``
+       - Summarizes all *Y* values in the given range (pseudo-area)
+
+     * - ``Peak FWHM``
+       - Calculates the *full width at half maximum* by finding the
+         *Peak Position* *Y*\ :sub:`max` in the given range and iterating to
+         higher and lower *X* values until *Y* is ≤ 0.5 |times| *Y*:sub:`max` in both
+         directions.
 
 map
 ---
@@ -380,5 +405,4 @@ Duisburg-Essen.
 
 .. |copy| unicode:: U+000A9 .. COPYRIGHT SIGN
 .. |rarr| unicode:: U+02192 .. RIGHTWARDS ARROW
-
-.. _Developer Guide: "Developer Guide"
+.. |times|  unicode:: U+000D7 .. MULTIPLICATION SIGN
