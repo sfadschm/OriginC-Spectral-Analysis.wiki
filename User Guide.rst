@@ -1,8 +1,3 @@
-.. |nbsp| unicode:: 0xa0
-   :trim:
-
-foo |nbsp| bar
-
 Spectral Analysis with OriginC
 
 Functionality
