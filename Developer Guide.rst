@@ -1,8 +1,8 @@
-.. hi:: title
+.. cssclass:: title
 
    |front-title|
 
-.. hi:: title-sub
+.. cssclass:: title-sub
 
    |front-subtitle|
 
@@ -82,8 +82,7 @@ of an *OriginPro* instance.
 
 .. header::
 
-   .. rst-class:: headertable
-
+hi
    .. list-table::
       :width: 100%
       :header-rows: 0

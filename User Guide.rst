@@ -1,11 +1,11 @@
 .. role:: underline
     :class: underline
 
-.. hi:: title
+.. cssclass:: title
 
    |front-title|
 
-.. hi:: title-sub
+.. cssclass:: title-sub
 
    |front-subtitle|
 
@@ -472,8 +472,7 @@ project and hiding all windows.
 
 .. header::
 
-   .. rst-class:: headertable
-
+hi
    .. list-table::
       :width: 100%
       :header-rows: 0
