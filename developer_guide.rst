@@ -1,7 +1,12 @@
-*Extending* Spectral Analysis with OriginC
-==========================================
+.. cssclass:: title
 
-**Last Update:** 13.09.2021 (v1.2.0)
+   |front-title|
+
+.. cssclass:: title-sub
+
+   |front-subtitle|
+
+**Last Update:**  07.03.2022 (v1.2.2)
 
 The *OriginC Spectral Analysis* package can easily be extended in
 functionality by installing plugin packages to *OriginPro*. The `GitHub
@@ -10,10 +15,17 @@ the project holds an exemplary plugin in the *src* directory. A packaged
 version is also provided with the releases in the *build* directory.
 
 Plugins should be installable in the same way as the main package. I.e.,
-they should be provided as *OriginPro* packages in the ``opx`` format.
+they should be provided as *OriginPro* packages in the :literal:`\  .opx \ ` format.
+
+.. contents::
+   :depth: 3
+
+.. raw:: pdf
+
+    PageBreak docsPage
 
 File Structure
---------------
+==============
 
 In principle, the file and folder structure of the plugin project is up
 to the developer if all references are defined correctly. For packaging,
@@ -22,10 +34,10 @@ single parent directory named as the plugin itself.
 
 As all source files will be copied to the *User File Folder* during
 install, not providing a parent directory will create a mess and can
-espacially lead to problems with ambiguous ``include`` calls.
+espacially lead to problems with ambiguous :literal:`\  include \ ` calls.
 
 Referencing
------------
+===========
 
 When referencing methods or functions of the main package, the relative
 path from the plugin directory must be given. E.g., if the plugin
@@ -35,7 +47,7 @@ included like this::
     #include "..\Spectral Analysis\headers\lang.h"
 
 Building
---------
+========
 
 After creating the plugin files, the plugin can be packaged via the
 *OriginPro Package Manager* in the *Tools* menu. Pay attention to
@@ -46,10 +58,10 @@ installation* dialog, the install script of the plugin should be
 executed.
 
 Installation
-------------
+============
 
 Each plugin should be provided with an installation file, e.g.,
-``install.ogs`` in the *Example Plugin*. This script will make the
+:literal:`\  install.ogs \ ` in the *Example Plugin*. This script will make the
 plugin functions available in the *OriginC* workspace after
 installation.
 
@@ -63,10 +75,49 @@ package are referenced in the *User Autoload* folder and compiled and
 linked. This procedure makes the plugin methods available at every start
 of an *OriginPro* instance.
 
---------------
+.. ######################### Definitions ######################### ..
 
-Copyright |copy| 2017-2022 Alexander Schmitz-Wunderlich, University of
-Duisburg-Essen.
+.. sectnum::
+    :depth: 3
+
+.. header::
+
+   .. rst-class:: headertable
+
+   .. list-table::
+      :width: 100%
+      :header-rows: 0
+
+      * - .. rst-class:: headerbody-sup
+
+          |title-sup|
+
+          .. rst-class:: headerbody
+
+          |title|
+
+.. footer::
+
+   .. rst-class:: footertable
+
+   .. list-table::
+      :width: 100%
+      :widths: 80 20
+      :header-rows: 0
+
+      * - .. rst-class:: footerbody-left
+
+          |copy| 2017-2022 Alexander Schmitz-Wunderlich, University of Duisburg-Essen
+
+        - .. rst-class:: footerbody-right
+
+          ###Page### of ###Total###
+
+
+.. |front-title|     replace:: OriginC Spectral Analysis
+.. |front-subtitle|  replace:: Developer Guide
+
+.. |title-sup|  replace:: Extending
+.. |title|      replace:: Spectral Analysis with OriginC
 
 .. |copy|   unicode:: U+000A9 .. COPYRIGHT SIGN
-.. |nbsp|   unicode:: U+000A0 .. NO-BREAK SPACE
