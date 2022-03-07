@@ -1,8 +1,3 @@
-Welcome!
-
-.. toctree::
-    :includehidden:
-    :titlesonly:
-
-    Developer Guide
-    User Guide
+ W e l c o m e ! 
+ 
+   
