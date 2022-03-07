@@ -78,7 +78,8 @@
 \n
 \n.\n.\n \nh\ne\na\nd\ne\nr\n:\n:\n
 \n
-\n\\nn\n
+\n \n \n \n.\n.\n \nr\ns\nt\n-\nc\nl\na\ns\ns\n:\n:\n \nh\ne\na\nd\ne\nr\nt\na\nb\nl\ne\n
+\n
 \n \n \n \n.\n.\n \nl\ni\ns\nt\n-\nt\na\nb\nl\ne\n:\n:\n
 \n \n \n \n \n \n \n:\nw\ni\nd\nt\nh\n:\n \n1\n0\n0\n%\n
 \n \n \n \n \n \n \n:\nh\ne\na\nd\ne\nr\n-\nr\no\nw\ns\n:\n \n0\n
@@ -93,7 +94,8 @@
 \n
 \n.\n.\n \nf\no\no\nt\ne\nr\n:\n:\n
 \n
-\n\\nn\n
+\n \n \n \n.\n.\n \nr\ns\nt\n-\nc\nl\na\ns\ns\n:\n:\n \nf\no\no\nt\ne\nr\nt\na\nb\nl\ne\n
+\n
 \n \n \n \n.\n.\n \nl\ni\ns\nt\n-\nt\na\nb\nl\ne\n:\n:\n
 \n \n \n \n \n \n \n:\nw\ni\nd\nt\nh\n:\n \n1\n0\n0\n%\n
 \n \n \n \n \n \n \n:\nw\ni\nd\nt\nh\ns\n:\n \n8\n0\n \n2\n0\n
