@@ -1,5 +1,3 @@
--
-
 Welcome to the Wiki.
 
 Feel yourself at home and visit the
@@ -9,3 +7,5 @@ Feel yourself at home and visit the
 or
 
 * `Developer Guide <Developer-Guide>`_ 
+
+-
