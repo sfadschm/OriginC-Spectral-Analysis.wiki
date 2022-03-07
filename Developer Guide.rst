@@ -82,7 +82,8 @@ of an *OriginPro* instance.
 
 .. header::
 
-aaa
+ 
+
    .. list-table::
       :width: 100%
       :header-rows: 0
@@ -97,7 +98,8 @@ aaa
 
 .. footer::
 
-aaa
+ 
+
    .. list-table::
       :width: 100%
       :widths: 80 20
