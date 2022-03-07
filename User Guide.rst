@@ -472,8 +472,7 @@ project and hiding all windows.
 
 .. header::
 
-   .. rst-class:: headertable
-
+-
    .. list-table::
       :width: 100%
       :header-rows: 0
@@ -488,8 +487,7 @@ project and hiding all windows.
 
 .. footer::
 
-   .. rst-class:: footertable
-
+-
    .. list-table::
       :width: 100%
       :widths: 80 20

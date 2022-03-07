@@ -1,8 +1,11 @@
-Welcome!
+Welcome to the Wiki.
 
-.. toctree::
-    :includehidden:
-    :titlesonly:
+Feel yourself at home and visit the
 
-    Developer Guide
-    User Guide
+* `User Guide <User-Guide>`_ 
+
+or
+
+* `Developer Guide <Developer-Guide>`_ 
+
+-

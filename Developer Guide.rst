@@ -82,8 +82,7 @@ of an *OriginPro* instance.
 
 .. header::
 
-   .. rst-class:: headertable
-
+-
    .. list-table::
       :width: 100%
       :header-rows: 0
@@ -98,8 +97,7 @@ of an *OriginPro* instance.
 
 .. footer::
 
-   .. rst-class:: footertable
-
+-
    .. list-table::
       :width: 100%
       :widths: 80 20
