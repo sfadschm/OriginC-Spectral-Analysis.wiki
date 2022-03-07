@@ -472,7 +472,7 @@ project and hiding all windows.
 
 .. header::
 
-\n
+aaa
    .. list-table::
       :width: 100%
       :header-rows: 0
@@ -487,7 +487,7 @@ project and hiding all windows.
 
 .. footer::
 
--
+aaa
    .. list-table::
       :width: 100%
       :widths: 80 20
