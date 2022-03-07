@@ -1,13 +1,7 @@
 .. role:: underline
     :class: underline
 
-.. cssclass:: title
-
-   |front-title|
-
-.. cssclass:: title-sub
-
-   |front-subtitle|
+ 
 
 **Last Update:** 07.03.2022 (v1.2.2)
 
