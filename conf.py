@@ -8,7 +8,7 @@ copyright = '2017-2022, Alexander Schmitz, University of Duisburg-Essen'
 
 # -- General configuration ---------------------------------------------------
 
-master_doc = "home"
+master_doc = "Home"
 
 extensions = ['rst2pdf.pdfbuilder']
 templates_path = ['../templates']
@@ -21,8 +21,8 @@ highlight_options = {'startinline': True}
 
 # (source start file, target name, title, author, options).
 pdf_documents = [
-    ('developer_guide', 'Developer Guide', 'Developer Guide', 'Alexander Schmitz'),
-    ('user_guide', 'User Guide', 'User Guide', 'Alexander Schmitz'),
+    ('Developer Guide', 'Developer Guide', 'Developer Guide', 'Alexander Schmitz'),
+    ('User Guide', 'User Guide', 'User Guide', 'Alexander Schmitz'),
 ]
 
 pdf_style_path = ['styles']
