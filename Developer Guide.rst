@@ -1,8 +1,8 @@
-.. cssclass:: title
+.. hi:: title
 
    |front-title|
 
-.. cssclass:: title-sub
+.. hi:: title-sub
 
    |front-subtitle|
 
