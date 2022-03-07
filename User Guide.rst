@@ -1,509 +1,509 @@
- . .   r o l e : :   u n d e r l i n e 
-         : c l a s s :   u n d e r l i n e 
- 
- . .   c s s c l a s s : :   t i t l e 
- 
-       | | | | 
- 
- * * L a s t   U p d a t e : * *   0 7 . 0 3 . 2 0 2 2   ( v 1 . 2 . 2 ) 
- 
- T h i s   i s   a n   * O r i g i n C *   l i b r a r y   p r o v i d i n g   s e v e r a l   s c r i p t s   f o r   i m p o r t i n g , 
- h a n d l i n g ,   a n d   e v a l u a t i n g   s p e c t r o s c o p i c   d a t a .   N o   w a r r a n t y   i s   g i v e n   f o r 
- f u n c t i o n a l i t y   o r   c o r r e c t n e s s ,   p l e a s e   v e r i f y   a l l   r e s u l t s   g e n e r a t e d   w i t h 
- t h i s   s c r i p t   m a n u a l l y . 
- 
- A l l   m e t h o d s   h a v e   b e e n   t e s t e d   w i t h   * O r i g i n P r o   2 0 2 1 - 2 0 2 1 b * ;   o l d e r   p r o g r a m 
- v e r s i o n s   s h o u l d   b e   u p d a t e d   a n y w a y s . 
- 
- . .   c o n t e n t s : : 
-       : d e p t h :   3 
- 
- . .   r a w : :   p d f 
- 
-         P a g e B r e a k   d o c s P a g e 
- 
- I n s t a l l a t i o n 
- = = = = = = = = = = = = 
- 
- 1 .   C o p y   t h e   f i l e   : l i t e r a l : ` \     b u i l d / S p e c t r a l   A n a l y s i s . o p x   \   `   t o   a   l o c a t i o n   o n   y o u r 
-       c o m p u t e r . 
- 
- 2 .   R u n   * O r i g i n P r o * . 
- 
- 3 .   D r a g   a n d   d r o p   : l i t e r a l : ` \     S p e c t r a l   A n a l y s i s . o p x   \   `   i n t o   * O r i g i n P r o * .   T h e 
-       i n s t a l l a t i o n   p r o c e s s   w i l l   s t a r t   a u t o m a t i c a l l y   a n d   a d d   a l l   r e q u i r e d 
-       f i l e s   t o   t h e   * U s e r   F o l d e r   W o r k s p a c e * . 
- 
-       I f   a n y   e r r o r s   o c c u r ,   t h e   s c r i p t   w i l l   s h o w   a   p r o m p t .   P l e a s e   c o n t a c t 
-       t h e   s c r i p t   p r o v i d e r   w i t h   t h e   d i s p l a y e d   e r r o r   c o d e . 
- 
- 4 .   A l l   s c r i p t s   w i l l   n o w   b e   a v a i l a b l e   a f t e r   e a c h   s t a r t   o f   * O r i g i n P r o * . 
- 
- U s a g e 
- = = = = = 
- 
- 1 .   O p e n   t h e   * S c r i p t   W i n d o w * . 
- 
-       ( * W i n d o w *   /   * S c r i p t   W i n d o w *   o r   S h o r t c u t   * A l t   +   S h i f t   +   3 * ) 
- 
- 2 .   T y p e   t h e   n a m e   o f   a   s c r i p t   ( s e e   ` M e t h o d s   < # m e t h o d s > ` _ )   i n t o   t h e   w i n d o w   a n d   c o n f i r m   w i t h   * E n t e r * . 
- 
-       ( E a c h   * E n t e r *   i n s i d e   t h e   * S c r i p t   W i n d o w *   w i l l   b e   i n t e r p r e t e d   a s   a 
-       c o m m a n d   c a l l .   I f   t h e   c u r r e n t   r o w   d o e s   n o t   c o n t a i n   a   v a l i d   s c r i p t 
-       n a m e ,   a n   e r r o r   w i l l   b e   p r i n t e d . ) 
- 
- E x t e n d i n g 
- = = = = = = = = = 
- 
- T h i s   p a c k a g e   c a n   e a s i l y   b e   e x t e n d e d   b y   o t h e r   c o d e   m o d u l e s . 
- 
- S e e   t h e   ` D e v e l o p e r   G u i d e   < D e v e l o p e r - G u i d e > ` _   a n d   t h e 
- * E x a m p l e   P l u g i n *   c o d e   i n   t h e   * s r c *   d i r e c t o r y . 
- 
- D e b u g g i n g 
- = = = = = = = = = 
- 
- I f   y o u   n e e d   t o   d e b u g   t h e   r u n t i m e   o f   a n y   f u n c t i o n   f r o m   t h i s   l i b r a r y   o r 
- y o u r   o w n ,   y o u   c a n   u s e   t h e   : l i t e r a l : ` \     t i m e r ( s t r i n g   l a b e l )   \   `   m e t h o d . 
- 
- 1 .   S k i p p i n g   t h e   * l a b e l *   p a r a m e t e r   r e s e t s   t h e   t i m e r   w i t h o u t   o u t p u t : : 
- 
-               t i m e r ( ) ; 
-               / /   n o   o u t p u t 
- 
- 2 .   T o   g e n e r a t e   o u t p u t ,   p a s s   a   d e s c r i p t o r   t o   t h e   * l a b e l *   p a r a m e t e r : : 
- 
-               t i m e r ( " T r a n s p o s e   S h e e t " ) ; 
-               / /   o u t p u t :   " T r a n s p o s e   S h e e t :   1 9   m s " 
- 
- M e t h o d s 
- = = = = = = = = = 
- 
- A l l   c a l l a b l e   m e t h o d s   c a n   b e   l o o k e d   u p   i n   t h e   f i l e   : l i t e r a l : ` \     m a i n . c   \   `   a n d   d o   n o t 
- r e q u i r e   a n y   p a r a m e t e r s   t o   b e   p a s s e d   w h e n   c a l l i n g   t h e m . 
- 
- H e l p e r   m e t h o d s   a r e   i n   t h e   h e a d e r   f i l e s   ( : l i t e r a l : ` \     * . h   \   ` )   i n   t h e   c o r r e s p o n d i n g 
- s u b f o l d e r s .   T h e y   c a n   i n   p r i n c i p l e   a l s o   b e   c a l l e d   f r o m   t h e   * S c r i p t   W i n d o w * , 
- h o w e v e r ,   i n   t h i s   c a s e   t h e   f u n c t i o n   p a r a m e t e r s   m u s t   b e   p a s s e d   i m m e d i a t e l y . 
- 
- D a t a   H a n d l i n g 
- - - - - - - - - - - - - - 
- 
- i m p o r t 
- ^ ^ ^ ^ ^ ^ 
- 
- A u t o m a t e s   d a t a   i m p o r t   f r o m   a   v a r i e t y   o f   s o u r c e s .   T h e   i m p o r t   f u n c t i o n s 
- f o r   s p e c t r a ,   3 D - m a p s   a n d   X Y - | l a m b d a | - I   d a t a   s u p p o r t   p u s h i n g   h e a d e r   l i n e s   t o   t h e 
- O r i g i n P r o   w o r k s h e e t   u s e r   p a r a m e t e r s   w i t h   t h e   p s e u d o - s y n t a x 
- * P a r a m N a m e : { T A B } V a l u e * . 
- 
- : u n d e r l i n e : ` P a r a m e t e r s ` 
- " " " " " " " " " " " " " " " " " " " " " " " 
- 
-     . .   l i s t - t a b l e : : 
-           : w i d t h s :   3 0   7 0 
-           : h e a d e r - r o w s :   1 
- 
-           *   -   * * P a r a m e t e r * * 
-               -   * * D e s c r i p t i o n * * 
- 
-           *   -   : l i t e r a l : ` \     T a r g e t   W o r k b o o k   \   ` 
-               -   N a m e   o f   t h e   w o r k b o o k   t o   a p p e n d   t h e   i m p o r t e d   d a t a   t o . 
-                   I f   n o t   s e t ,   w i l l   c r e a t e   a   n e w   w o r k b o o k . 
- 
-           *   -   : l i t e r a l : ` \     T a r g e t   W o r k s h e e t   \   ` 
-               -   N a m e   o f   t h e   w o r k s h e e t   t o   a p p e n d   t h e   i m p o r t e d   d a t a 
-                   t o .   I f   n o t   s e t ,   w i l l   c r e a t e   a   n e w   w o r k s h e e t . 
- 
-           *   -   : l i t e r a l : ` \     D a t a   T y p e   \   ` 
-               -   T h e   s o u r c e   t y p e   o f   t h e   d a t a   ( s e e   * b * ) . 
- 
-           *   -   : l i t e r a l : ` \     D e l i m i t e r   \   ` 
-               -   T h e   c o l u m n   v a l u e   d e l i m i t e r   o f   t h e   s o u r c e   f i l e   ( u s u a l l y 
-                   * T a b * ,   s o m e t i m e s   * W h i t e s p a c e * ) . 
- 
-           *   -   : l i t e r a l : ` \     D e c .   S e p a r a t o r   \   ` 
-               -   T h e   d e c i m a l   s e p a r a t o r   o f   t h e   s o u r c e   f i l e . 
- 
-           *   -   : l i t e r a l : ` \     C o n s t a n t   X - A x e s   \   ` 
-               -   I f   c h e c k e d ,   r e m o v e s   t h e   * X * - c o l u m n s   o f   a l l   i m p o r t e d 
-                   f i l e s   e x c e p t   t h e   f i r s t . 
- 
-           *   -   : l i t e r a l : ` \     C r e a t e   S p a r k l i n e s ?   \   ` 
-               -   I f   c h e c k e d ,   c r e a t e s   s p a r k l i n e s   f o r   a l l   i m p o r t e d 
-                   d a t a   c o l u m n s .   ( U s e   w i t h   c a u t i o n ,   c r e a t e s   h e a v y   C P U   l o a d ! ) 
- 
- : u n d e r l i n e : ` D a t a t y p e s ` 
- " " " " " " " " " " " " " " " " " " " " " " 
- 
-     . .   l i s t - t a b l e : : 
-           : w i d t h s :   2 5   7 5 
-           : h e a d e r - r o w s :   1 
- 
-           *   -   * * D a t a   T y p e * * 
-               -   * * D e s c r i p t i o n * * 
- 
-           *   -   : l i t e r a l : ` \     S p e c t r a   F i l e s   \   ` 
-               -   E . g . ,   s p e c t r a   f r o m   * L a b S p e c *   o r   * U V P r o b e * .   I m p o r t e d 
-                   f i l e   n a m e s   w i l l   b e   w r i t t e n   t o   t h e   c o l u m n   c o m m e n t s . 
- 
-           *   -   : l i t e r a l : ` \     3 D - M a p s   \   ` 
-               -   E . g . ,   t i m e   t r a c e s   f r o m   * L a b S p e c * ,   p e a k   m a p s   f r o m   * N T - M D T *   o r 
-                   R a m a n   i m a g e s   g e n e r a t e d   w i t h   t h e   * R a m a n   T o o l   S e t   2 . 0 * .   T h e   f i l e   s t r u c t u r e 
-                   m u s t   b e   * X Y - I *   . . .   F i l e   n a m e s   a r e   u s e d   a s   w o r k s h e e t   n a m e s . 
-                   * X Y * - c o o r d i n a t e s   a n d   o t h e r   a x e s   a r e   w r i t t e n   t o   t h e   u s e r   p a r a m e t e r s . 
- 
-           *   -   : l i t e r a l : ` \     4 D - M a p s   \   ` 
-               -   E . g . ,   r a w   m a p   d a t a   f r o m   * N T - M D T *   ( X Y - | l a m b d a | - I   . . . ) .   F i l e   n a m e s 
-                   a r e   u s e d   a s   w o r k s h e e t   n a m e s .   * X Y * - c o o r d i n a t e s   a r e   w r i t t e n   t o   t h e   u s e r 
-                   p a r a m e t e r s .   N o t e   t h a t   * N T - M D T *   d a t a   m u s t   b e   e x p o r t e d   f r o m   * I m a g e 
-                   A n a l y s i s *   a s   a   * M A T L A B *   f i l e   ( * \ * . m * ) ! 
- 
-           *   -   : l i t e r a l : ` \     T r a c k s   \   ` 
-               -   X M L - F i l e s   g e n e r a t e d   v i a   * I m a g e J   T r a c k M a t e *   c o n t a i n i n g   p a r t i c l e 
-                   t r a c k i n g   i n f o r m a t i o n .   M e t a d a t a   ( e . g . ,   * t i m e   a x i s *   a n d   * X Y * - c o o r d i n a t e s ) 
-                   a r e   w r i t t e n   t o   t h e   u s e r   p a r a m e t e r s . 
- 
- c o r r e c t 
- ^ ^ ^ ^ ^ ^ ^ 
- 
- M a n i p u l a t e s   a l l   d a t a s e t s   i n   a   s e l e c t a b l e   w o r k s h e e t   o f   t h e   a c t i v e 
- w o r k b o o k .   F o r   e a c h   s e l e c t e d   m e t h o d ,   t h e   r e s u l t s   a r e   s t o r e d   i n   a   n e w 
- w o r k s h e e t ,   w h i c h   i s   t h e n   u s e d   a s   t h e   d a t a   s o u r c e   w o r k s h e e t   f o r   t h e 
- s u b s e q u e n t   c o r r e c t i o n   m e t h o d . 
- 
- : u n d e r l i n e : ` P a r a m e t e r s `   ( v a r y   d e p e n d i n g   o n   t h e   c h o s e n   m e t h o d ) 
- " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " 
- 
-     . .   l i s t - t a b l e : : 
-           : w i d t h s :   2 0   8 0 
-           : h e a d e r - r o w s :   1 
- 
-           *   -   * * P a r a m e t e r * * 
-               -   * * D e s c r i p t i o n * * 
- 
-           *   -   : l i t e r a l : ` \     D a t a   S o u r c e   \   ` 
-               -   D r o p d o w n   f i e l d   t o   s e l e c t   t h e   s o u r c e   d a t a   w o r k s h e e t . 
- 
-           *   -   : l i t e r a l : ` \     W o r k s h e e t   \   ` 
-               -   D r o p d o w n   f i e l d   t o   s e l e c t   t h e   r e f e r e n c e   d a t a   w o r k s h e e t   ( o n l y 
-                   i n   s e l e c t e d   m e t h o d s ) . 
- 
-           *   -   : l i t e r a l : ` \     P a r a m e t e r   \   ` 
-               -   D r o p d o w n   f i e l d   t o   s e l e c t   t h e   u s e r   p a r a m e t e r   c o n t a i n i n g   t h e 
-                   r e f e r e n c e   d a t a   ( i n   t h e   c u r r e n t   w o r k s h e e t )   o r   c o n n e c t i n g   t h e   d a t a   a n d 
-                   r e f e r e n c e   w o r k s h e e t s   ( o n l y   i n   s e l e c t e d   m e t h o d s ) . 
- 
- : u n d e r l i n e : ` M e t h o d s `   ( s e l e c t e d   v i a   c h e c k b o x e s   i n   i n i t i a l   d i a l o g ) 
- " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " " 
- 
-     . .   l i s t - t a b l e : : 
-           : w i d t h s :   3 7   6 3 
-           : h e a d e r - r o w s :   1 
- 
-           *   -   * * M e t h o d * * 
-               -   * * D e s c r i p t i o n * * 
- 
-           *   -   : l i t e r a l : ` \     M a s k e d   D a t a   R e m o v a l   \   ` 
-               -   C l e a r s   a l l   c e l l s   o f   t h e   s o u r c e   w o r k s h e e t   t h a t   h a v e 
-                   b e e n   * m a s k e d *   ( e . g . ,   i n   a   g r a p h   w i n d o w )   a n d   f i l l s   t h e m   w i t h   m e a n   v a l u e s 
-                   ( a v e r a g i n g   w i n d o w :   1 0   d a t a   p o i n t s ) . 
- 
-           *   -   : l i t e r a l : ` \     B a c k g r o u n d   S u b t r a c t i o n   \   ` 
-               -   S u b t r a c t s   r e f e r e n c e   d a t a   f r o m   a l l   d a t a s e t s . 
- 
-                   T h e   * R e f e r e n c e *   m o d e   u s e s   r e f e r e n c e   s p e c t r a   c o n n e c t e d   v i a   a   s e l e c t a b l e 
-                   u s e r   p a r a m e t e r . 
- 
-                   * * P a r a m e t e r s : * *   * W o r k s h e e t * ,   * P a r a m e t e r * 
- 
-                   T h e   * M e d i a n *   m o d e   u s e s   t h e   m e d i a n   v a l u e   o f   t h e   u s e r   d e f i n e d   s p e c t r a l 
-                   s u b r e g i o n . 
- 
-                   * * P a r a m e t e r s : * *   * S t a r t * ,   * S t o p * 
- 
-                   T h e   * C o n s t a n t *   m o d e   u s e s   a   f i x e d   v a l u e . 
- 
-                   * * P a r a m e t e r s : * *   * V a l u e * 
- 
-           *   -   : l i t e r a l : ` \     S p i k e   R e m o v a l   \   ` 
-               -   A u t o m a t i c a l l y   r e m o v e s   s p i k e s   f r o m   t h e   w o r k s h e e t .   T h i s 
-                   m e t h o d   i s   b a s e d   o n   t h e   W h i t a k e r - H a y e r   a l g o r i t h m ,   s e e   ` C h e m o l a b 
-                   2 0 1 8   < h t t p s : / / d x . d o i . o r g / 1 0 . 1 0 1 6 / j . c h e m o l a b . 2 0 1 8 . 0 6 . 0 0 9 > ` _ _ . 
- 
-                   * * P a r a m e t e r s : * *   * Z - T h r e s h o l d * ,   * A v e r a g i n g   W i d t h * 
- 
-           *   -   : l i t e r a l : ` \     S e t u p   C o r r e c t i o n   \   ` 
-               -   A p p l i e s   a   s e t u p   c a l i b r a t i o n   c u r v e   t o   t h e   s o u r c e   d a t a 
-                   b y   d i v i s i o n .   I f   n o   r e f e r e n c e   u s e r   l a b e l   i s   s e l e c t e d ,   t h i s   m e t h o d 
-                   d e f a u l t s   t o   t h e   f i r s t   t w o   c o l u m n s   o f   t h e   r e f e r e n c e   w o r k s h e e t . 
- 
-                   * * P a r a m e t e r s : * *   * W o r k s h e e t ,   P a r a m e t e r * 
- 
-           *   -   : l i t e r a l : ` \     F i l t e r   C o r r e c t i o n   \   ` 
-               -   C o r r e c t s   t h e   s o u r c e   d a t a   w i t h   a   s e t   o f   n e u t r a l 
-                   d e n s i t y   f i l t e r   t r a n s m i s s i o n   c u r v e s   b y   d i v i s i o n .   T h e   t r a n s m i s s i o n   d a t a   o f 
-                   t h e   f i l t e r s   m u s t   b e   a b s o l u t e   v a l u e s . 
- 
-                   * * P a r a m e t e r s : * *   * W o r k s h e e t * ,   * P a r a m e t e r * 
- 
-           *   -   : l i t e r a l : ` \     I n t e g r a t i o n   C o r r e c t i o n   \   ` 
-               -   D i v i d e s   a l l   d a t a s e t s   b y   t h e   i n t e g r a t i o n   t i m e 
-                   p r o v i d e d   i n   a   u s e r   p a r a m e t e r   o f   t h e   s o u r c e   w o r k s h e e t .   T h e   s e l e c t e d   u s e r 
-                   l a b e l   m u s t   o n l y   c o n t a i n   n u m e r i c a l   d a t a ! 
- 
-                   * * P a r a m e t e r s : * *   * P a r a m e t e r * 
- 
-           *   -   : l i t e r a l : ` \     J a c o b i a n   T r a n s f o r m a t i o n   \   ` 
-               -   P e r f o r m s   a   J a c o b i a n   T r a n s f o r m a t i o n   t o   t h e 
-                   e n e r g y   s p a c e   o n   a l l   s o u r c e   d a t a s e t s   ( C a u t i o n !   N o t   t o   b e   u s e d   f o r   P L E   o r 
-                   a b s o r p t i o n   d a t a . ) . 
- 
-                   * * P a r a m e t e r s * * :   * n o n e * 
- 
-           *   -   : l i t e r a l : ` \     N o r m a l i s a t i o n   \   ` 
-               -   N o r m a l i s e s   a l l   s o u r c e   d a t a s e t s   b y   d i v i d i n g   t h e m   b y 
-                   t h e i r   r e s p e c t i v e   m a x i m u m   v a l u e . 
- 
-                   * * P a r a m e t e r s : * *   * n o n e * 
- 
- a n a l y z e 
- ^ ^ ^ ^ ^ ^ ^ 
- 
- E x e c u t e s   s i m p l e   s p e c t r o s c o p i c   a n a l y t i c s   o n   t h e   c u r r e n t   w o r k s h e e t . 
- 
- : u n d e r l i n e : ` P a r a m e t e r s ` 
- " " " " " " " " " " " " " " " " " " " " " " " 
- 
-     . .   l i s t - t a b l e : : 
-           : w i d t h s :   2 7   7 3 
-           : h e a d e r - r o w s :   1 
- 
-           *   -   * * P a r a m e t e r * * 
-               -   * * D e s c r i p t i o n * * 
- 
-           *   -   : l i t e r a l : ` \     D a t a s e t   N a m e   \   ` 
-               -   T h e   n a m e   t h a t   w i l l   a p p e a r   i n   t h e   l o n g   n a m e   o f   t h e   r e s u l t 
-                   c o l u m n   i n   t h e   e v a l u a t i o n   s h e e t . 
- 
-           *   -   : l i t e r a l : ` \     M e t h o d   \   ` 
-               -   T h e   m a t h e m a t i c a l   e v a l u a t i o n   m e t h o d   t o   a p p l y   t o   t h e   d a t a . 
- 
-           *   -   : l i t e r a l : ` \     S k i p   A b s c i s s a e ?   \   ` 
-               -   I f   c h e c k e d ,   d o e s   n o t   g e n e r a t e   n e w   a b s c i s s a   i n   t h e 
-                   r e s u l t   s h e e t ,   e . g . ,   i f   t h e y   h a v e   a l r e a d y   b e e n   g e n e r a t e d   w i t h   t h e   l a s t 
-                   r u n   o f   t h e   m e t h o d . 
- 
-           *   -   : l i t e r a l : ` \     X - A b s c i s s a   \   ` 
-               -   T h e   n a m e   o f   t h e   u s e r   l a b e l   t h a t   h o l d s   t h e   d a t a 
-                   r e p r e s e n t i n g   t h e   n e w   * X *   v a l u e s   o f   t h e   e v a l u a t i o n   r e s u l t . 
- 
-           *   -   : l i t e r a l : ` \     Y - A b s c i s s a   \   ` 
-               -   S e e   : l i t e r a l : ` \     X - A b s c i s s a   \   ` .   I f   s e t   t o   * n o n e * ,   v a l u e s   i n   t h e 
-                   r e s u l t   s h e e t   w i l l   b e   a s s i g n e d   * Y * ,   i f   s e t ,   v a l u e s 
-                   w i l l   b e   a s s i g n e d   * Z *   ( e . g . ,   f o r   m a p   a n a l y s i s ) . 
- 
-           *   -   : l i t e r a l : ` \     X   S t a r t   V a l u e   \   ` 
-               -   T h e   l o w e r   b o u n d   o f   * X *   v a l u e s   t o   e v a l u a t e ;   i f   * 0 * ,   w i l l 
-                   d e f a u l t   t o   t h e   f i r s t   d a t a   r o w . 
- 
-           *   -   : l i t e r a l : ` \     X   S t o p   V a l u e   \   ` 
-               -   T h e   u p p e r   b o u n d   o f   * X *   v a l u e s   t o   e v a l u a t e ;   i f   * 0 * ,   w i l l 
-                   d e f a u l t   t o   t h e   l a s t   d a t a   r o w . 
- 
- : u n d e r l i n e : ` M e t h o d s ` 
- " " " " " " " " " " " " " " " " " " " " 
- 
-     . .   l i s t - t a b l e : : 
-           : w i d t h s :   2 5   7 5 
-           : h e a d e r - r o w s :   1 
- 
-           *   -   * * M e t h o d * * 
-               -   * * D e s c r i p t i o n * * 
- 
-           *   -   : l i t e r a l : ` \     P e a k   P o s i t i o n   \   ` 
-               -   F i n d s   t h e   p o i n t   w i t h   t h e   h i g h e s t   * Y *   v a l u e   i n   t h e   g i v e n 
-                   r a n g e . 
- 
-           *   -   : l i t e r a l : ` \     M a s s   C e n t r e   \   ` 
-               -   C a l c u l a t e s   t h e   c e n t r o i d   i n   t h e   g i v e n   r a n g e . 
- 
-           *   -   : l i t e r a l : ` \     P e a k   I n t e n s i t y   \   ` 
-               -   R e t u r n s   t h e   h i g h e s t   * Y *   v a l u e   i n   t h e   g i v e n   r a n g e . 
- 
-           *   -   : l i t e r a l : ` \     P e a k   A r e a   \   ` 
-               -   S u m m a r i z e s   a l l   * Y *   v a l u e s   i n   t h e   g i v e n   r a n g e   ( p s e u d o - a r e a ) 
- 
-           *   -   : l i t e r a l : ` \     P e a k   F W H M   \   ` 
-               -   C a l c u l a t e s   t h e   * f u l l   w i d t h   a t   h a l f   m a x i m u m *   b y   f i n d i n g   t h e 
-                   * P e a k   P o s i t i o n *   * Y * \   m a x   i n   t h e   g i v e n   r a n g e   a n d   i t e r a t i n g   t o 
-                   h i g h e r   a n d   l o w e r   * X *   v a l u e s   u n t i l   * Y *   | l t e q |   0 . 5   | t i m e s |   * Y * \   m a x   i n   b o t h 
-                   d i r e c t i o n s . 
- 
- m a p 
- ^ ^ ^ 
- 
- T r a n s f o r m s   t h e   d a t a s e t s   i n   t h e   c u r r e n t l y   a c t i v e   w o r k s h e e t   t o   a   d i f f e r e n t 
- r e p r e s e n t a t i o n   ( e . g . ,   g e n e r a t e   * 3 D - M a p *   f r o m   * X Y Z *   c o l u m n s ) . 
- 
- : u n d e r l i n e : ` P a r a m e t e r s ` 
- " " " " " " " " " " " " " " " " " " " " " " " 
- 
-     . .   l i s t - t a b l e : : 
-           : w i d t h s :   2 0   8 0 
-           : h e a d e r - r o w s :   1 
- 
-           *   -   * * P a r a m e t e r * * 
-               -   * * D e s c r i p t i o n * * 
- 
-           *   -   : l i t e r a l : ` \     M e t h o d   \   ` 
-               -   D r o p d o w n   f i e l d   t o   s e l e c t   t h e   d a t a   c o n v e r s i o n   m e t h o d . 
- 
- 
- : u n d e r l i n e : ` M e t h o d s ` 
- " " " " " " " " " " " " " " " " " " " " 
- 
-     . .   l i s t - t a b l e : : 
-           : w i d t h s :   3 0   7 0 
-           : h e a d e r - r o w s :   1 
- 
-           *   -   * * M e t h o d * * 
-               -   * * D e s c r i p t i o n * * 
- 
-           *   -   : l i t e r a l : ` \     X Y Z - D a t a   t o   M a t r i x   \   ` 
-               -   T r a n s f o r m s   a   * Z *   d a t a s e t   i n t o   a n   * X Y Z * - M a p .   * X Y * 
-                   d a t a   c a n   b e   e x t r a c t e d   f r o m   t h e   c o l u m n   d e s i g n a t i o n s   o r   f r o m   u s e r   i n p u t . 
- 
-           *   -   : l i t e r a l : ` \     4 D - L i n e s c a n   \   ` 
-               -   E x t r a c t s   a   l i n e   s c a n   a l o n g   o n e   a x i s   f r o m   a n   i m p o r t e d 
-                   X Y - | l a m b d a | - I   m a p   ( e . g . ,   f r o m   * N T - M D T *   o r   * L a b V i e w * ) . 
- 
- i n t e r p o l a t e 
- ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ 
- 
- I n t e r p o l a t e s   a l l   * X Y * - d a t a s e t s   i n   t h e   c u r r e n t l y   a c t i v e   w o r k s h e e t   o n t o   a 
- n e w   * X * - a x i s .   T h e   n e w   a x i s   m u s t   b e   i n c l u d e d   i n   t h e   s a m e   w o r k s h e e t . 
- 
- : u n d e r l i n e : ` P a r a m e t e r s ` 
- " " " " " " " " " " " " " " " " " " " " " " " 
- 
-     . .   l i s t - t a b l e : : 
-           : w i d t h s :   2 0   8 0 
-           : h e a d e r - r o w s :   1 
- 
-           *   -   * * P a r a m e t e r * * 
-               -   * * D e s c r i p t i o n * * 
- 
-           *   -   : l i t e r a l : ` \     N e w   X - A x i s   \   ` 
-               -   T h e   s o u r c e   c o l u m n   c o n t a i n i n g   t h e   n e w   * X * - a x i s   d a t a . 
- 
- p e a k s 
- ^ ^ ^ ^ ^ 
- 
- C o n v e n i e n c e   m e t h o d   f o r   p e a k   f i t t i n g   t h a t   c o l l e c t s   a   s e l e c t e d   c o l u m n   f r o m 
- a l l   * P e a k P r o p e r t i e s \ * *   w o r k s h e e t s   i n   t h e   c u r r e n t l y   a c t i v e   w o r k b o o k .   T h e 
- d a t a   a r e   c o l l e c t e d   i n   a   n e w   s h e e t ,   t r a n s p o s e d   a n d   s o m e   b a s i c   s t a t i s t i c s 
- ( m e a n   a n d   s t a n d a r d   d e v i a t i o n )   a r e   c a l c u l a t e d .   A l l   r e s u l t s   a r e 
- a u t o - u p d a t e d   s u c h   t h a t   a d j u s t m e n t s   t o   i n d i v i d u a l   f i t t i n g s   w i l l   d i r e c t l y 
- b e   r e f l e c t e d . 
- 
- : u n d e r l i n e : ` P a r a m e t e r s ` 
- " " " " " " " " " " " " " " " " " " " " " " " 
- 
-     . .   l i s t - t a b l e : : 
-           : w i d t h s :   2 5   7 5 
-           : h e a d e r - r o w s :   1 
- 
-           *   -   * * P a r a m e t e r * * 
-               -   * * D e s c r i p t i o n * * 
- 
-           *   -   : l i t e r a l : ` \     N a m e   \   ` 
-               -   T h e   d a t a s e t   i d e n t i f i e r   u s e d   t o   n a m e   t h e   r e s u l t   s h e e t s . 
- 
-           *   -   : l i t e r a l : ` \     T a r g e t   C o l u m n   \   ` 
-               -   T h e   s o u r c e   c o l u m n   f r o m   t h e   * P e a k P r o p e r t i e s *   s h e e t . 
- 
- s e t L o w e r B o u n d 
- ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ ^ 
- 
- R e p l a c e s   a l l   v a l u e s   i n   t h e   a c t i v e   w o r k s h e e t   s m a l l e r   t h a n   * l o w e r B o u n d * 
- w i t h   * 0 * . 
- 
- * l o w e r B o u n d *   d e f a u l t s   t o   * 0 *   i f   o m i t t e d   ( a l l   n e g a t i v e   d a t a   a r e   s e t   t o   * 0 * ) . 
- 
- : u n d e r l i n e : ` P a r a m e t e r s ` 
- " " " " " " " " " " " " " " " " " " " " " " " 
- 
-     . .   l i s t - t a b l e : : 
-           : w i d t h s :   2 5   7 5 
-           : h e a d e r - r o w s :   1 
- 
-           *   -   * * P a r a m e t e r * * 
-               -   * * D e s c r i p t i o n * * 
- 
-           *   -   : l i t e r a l : ` \     l o w e r B o u n d   ( 0 )   \   ` 
-               -   T h i s   p a r a m e t e r   m u s t   b e   p a s s e d   w h e n   c a l l i n g   t h e 
-                   m e t h o d ,   t h e r e   i s   n o   u s e r   d i a l o g . 
- 
- M i s c e l l a n e o u s 
- - - - - - - - - - - - - - 
- 
- r e n a m e W b s 
- ^ ^ ^ ^ ^ ^ ^ ^ ^ 
- 
- R e n a m e s   t h e   * S h o r t   N a m e *   f i e l d   o f   a l l   w o r k b o o k s   i n   t h e   c u r r e n t   f o l d e r 
- b a s e d   o n   t h e i r   * L o n g   N a m e s *   ( e . g . ,   t o   e n a b l e   s o r t i n g   i n   t h e   * H o r i b a 
- F l u o r e s s e n c e *   s o f t w a r e ) . 
- 
- r e d u c e 
- ^ ^ ^ ^ ^ ^ 
- 
- R e d u c e s   t h e   p r o j e c t ' s   C P U   l o a d   b y   d e l e t i n g   ( ! )   a l l   s p a r k l i n e s   i n   t h e 
- p r o j e c t   a n d   h i d i n g   a l l   w i n d o w s . 
- 
- . .   # # # # # # # # # # # # # # # # # # # # # # # # #   D e f i n i t i o n s   # # # # # # # # # # # # # # # # # # # # # # # # #   . . 
- 
- . .   s e c t n u m : : 
-         : d e p t h :   3 
- 
- . .   h e a d e r : : 
- 
-   
-       . .   l i s t - t a b l e : : 
-             : w i d t h :   1 0 0 % 
-             : h e a d e r - r o w s :   0 
- 
-             *   -   . .   r s t - c l a s s : :   h e a d e r b o d y - s u p 
- 
-                     | t i t l e - s u p | 
- 
-                     . .   r s t - c l a s s : :   h e a d e r b o d y 
- 
-                     | t i t l e | 
- 
- . .   f o o t e r : : 
- 
-   
-       . .   l i s t - t a b l e : : 
-             : w i d t h :   1 0 0 % 
-             : w i d t h s :   8 0   2 0 
-             : h e a d e r - r o w s :   0 
- 
-             *   -   . .   r s t - c l a s s : :   f o o t e r b o d y - l e f t 
- 
-                     | c o p y |   2 0 1 7 - 2 0 2 2   A l e x a n d e r   S c h m i t z - W u n d e r l i c h ,   U n i v e r s i t y   o f   D u i s b u r g - E s s e n 
- 
-                 -   . .   r s t - c l a s s : :   f o o t e r b o d y - r i g h t 
- 
-                     # # # P a g e # # #   o f   # # # T o t a l # # # 
- 
- . .   | |           r e p l a c e : :   O r i g i n C   S p e c t r a l   A n a l y s i s 
- . .   | |     r e p l a c e : :   U s e r   G u i d e 
- 
- . .   | t i t l e - s u p |     r e p l a c e : :   U s i n g 
- . .   | t i t l e |             r e p l a c e : :   S p e c t r a l   A n a l y s i s   w i t h   O r i g i n C 
- 
- . .   | c o p y |       u n i c o d e : :   U + 0 0 0 A 9   . .   C O P Y R I G H T   S I G N 
- . .   | t i m e s |     u n i c o d e : :   U + 0 0 0 D 7   . .   M U L T I P L I C A T I O N   S I G N 
- . .   | l a m b d a |   u n i c o d e : :   U + 0 0 3 B B   . .   G R E E K   S M A L L   L A M B D A 
- . .   | l t e q |       u n i c o d e : :   U + 0 2 2 6 4   . .   L E S S   T H A N   O R   E Q U A L 
+\n.\n.\n \nr\no\nl\ne\n:\n:\n \nu\nn\nd\ne\nr\nl\ni\nn\ne\n
+\n \n \n \n \n:\nc\nl\na\ns\ns\n:\n \nu\nn\nd\ne\nr\nl\ni\nn\ne\n
+\n
+\n.\n.\n \nc\ns\ns\nc\nl\na\ns\ns\n:\n:\n \nt\ni\nt\nl\ne\n
+\n
+\n \n \n \n|\n|\n|\n|\n
+\n
+\n*\n*\nL\na\ns\nt\n \nU\np\nd\na\nt\ne\n:\n*\n*\n \n0\n7\n.\n0\n3\n.\n2\n0\n2\n2\n \n(\nv\n1\n.\n2\n.\n2\n)\n
+\n
+\nT\nh\ni\ns\n \ni\ns\n \na\nn\n \n*\nO\nr\ni\ng\ni\nn\nC\n*\n \nl\ni\nb\nr\na\nr\ny\n \np\nr\no\nv\ni\nd\ni\nn\ng\n \ns\ne\nv\ne\nr\na\nl\n \ns\nc\nr\ni\np\nt\ns\n \nf\no\nr\n \ni\nm\np\no\nr\nt\ni\nn\ng\n,\n
+\nh\na\nn\nd\nl\ni\nn\ng\n,\n \na\nn\nd\n \ne\nv\na\nl\nu\na\nt\ni\nn\ng\n \ns\np\ne\nc\nt\nr\no\ns\nc\no\np\ni\nc\n \nd\na\nt\na\n.\n \nN\no\n \nw\na\nr\nr\na\nn\nt\ny\n \ni\ns\n \ng\ni\nv\ne\nn\n \nf\no\nr\n
+\nf\nu\nn\nc\nt\ni\no\nn\na\nl\ni\nt\ny\n \no\nr\n \nc\no\nr\nr\ne\nc\nt\nn\ne\ns\ns\n,\n \np\nl\ne\na\ns\ne\n \nv\ne\nr\ni\nf\ny\n \na\nl\nl\n \nr\ne\ns\nu\nl\nt\ns\n \ng\ne\nn\ne\nr\na\nt\ne\nd\n \nw\ni\nt\nh\n
+\nt\nh\ni\ns\n \ns\nc\nr\ni\np\nt\n \nm\na\nn\nu\na\nl\nl\ny\n.\n
+\n
+\nA\nl\nl\n \nm\ne\nt\nh\no\nd\ns\n \nh\na\nv\ne\n \nb\ne\ne\nn\n \nt\ne\ns\nt\ne\nd\n \nw\ni\nt\nh\n \n*\nO\nr\ni\ng\ni\nn\nP\nr\no\n \n2\n0\n2\n1\n-\n2\n0\n2\n1\nb\n*\n;\n \no\nl\nd\ne\nr\n \np\nr\no\ng\nr\na\nm\n
+\nv\ne\nr\ns\ni\no\nn\ns\n \ns\nh\no\nu\nl\nd\n \nb\ne\n \nu\np\nd\na\nt\ne\nd\n \na\nn\ny\nw\na\ny\ns\n.\n
+\n
+\n.\n.\n \nc\no\nn\nt\ne\nn\nt\ns\n:\n:\n
+\n \n \n \n:\nd\ne\np\nt\nh\n:\n \n3\n
+\n
+\n.\n.\n \nr\na\nw\n:\n:\n \np\nd\nf\n
+\n
+\n \n \n \n \nP\na\ng\ne\nB\nr\ne\na\nk\n \nd\no\nc\ns\nP\na\ng\ne\n
+\n
+\nI\nn\ns\nt\na\nl\nl\na\nt\ni\no\nn\n
+\n=\n=\n=\n=\n=\n=\n=\n=\n=\n=\n=\n=\n
+\n
+\n1\n.\n \nC\no\np\ny\n \nt\nh\ne\n \nf\ni\nl\ne\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nb\nu\ni\nl\nd\n/\nS\np\ne\nc\nt\nr\na\nl\n \nA\nn\na\nl\ny\ns\ni\ns\n.\no\np\nx\n \n\\n \n`\n \nt\no\n \na\n \nl\no\nc\na\nt\ni\no\nn\n \no\nn\n \ny\no\nu\nr\n
+\n \n \n \nc\no\nm\np\nu\nt\ne\nr\n.\n
+\n
+\n2\n.\n \nR\nu\nn\n \n*\nO\nr\ni\ng\ni\nn\nP\nr\no\n*\n.\n
+\n
+\n3\n.\n \nD\nr\na\ng\n \na\nn\nd\n \nd\nr\no\np\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nS\np\ne\nc\nt\nr\na\nl\n \nA\nn\na\nl\ny\ns\ni\ns\n.\no\np\nx\n \n\\n \n`\n \ni\nn\nt\no\n \n*\nO\nr\ni\ng\ni\nn\nP\nr\no\n*\n.\n \nT\nh\ne\n
+\n \n \n \ni\nn\ns\nt\na\nl\nl\na\nt\ni\no\nn\n \np\nr\no\nc\ne\ns\ns\n \nw\ni\nl\nl\n \ns\nt\na\nr\nt\n \na\nu\nt\no\nm\na\nt\ni\nc\na\nl\nl\ny\n \na\nn\nd\n \na\nd\nd\n \na\nl\nl\n \nr\ne\nq\nu\ni\nr\ne\nd\n
+\n \n \n \nf\ni\nl\ne\ns\n \nt\no\n \nt\nh\ne\n \n*\nU\ns\ne\nr\n \nF\no\nl\nd\ne\nr\n \nW\no\nr\nk\ns\np\na\nc\ne\n*\n.\n
+\n
+\n \n \n \nI\nf\n \na\nn\ny\n \ne\nr\nr\no\nr\ns\n \no\nc\nc\nu\nr\n,\n \nt\nh\ne\n \ns\nc\nr\ni\np\nt\n \nw\ni\nl\nl\n \ns\nh\no\nw\n \na\n \np\nr\no\nm\np\nt\n.\n \nP\nl\ne\na\ns\ne\n \nc\no\nn\nt\na\nc\nt\n
+\n \n \n \nt\nh\ne\n \ns\nc\nr\ni\np\nt\n \np\nr\no\nv\ni\nd\ne\nr\n \nw\ni\nt\nh\n \nt\nh\ne\n \nd\ni\ns\np\nl\na\ny\ne\nd\n \ne\nr\nr\no\nr\n \nc\no\nd\ne\n.\n
+\n
+\n4\n.\n \nA\nl\nl\n \ns\nc\nr\ni\np\nt\ns\n \nw\ni\nl\nl\n \nn\no\nw\n \nb\ne\n \na\nv\na\ni\nl\na\nb\nl\ne\n \na\nf\nt\ne\nr\n \ne\na\nc\nh\n \ns\nt\na\nr\nt\n \no\nf\n \n*\nO\nr\ni\ng\ni\nn\nP\nr\no\n*\n.\n
+\n
+\nU\ns\na\ng\ne\n
+\n=\n=\n=\n=\n=\n
+\n
+\n1\n.\n \nO\np\ne\nn\n \nt\nh\ne\n \n*\nS\nc\nr\ni\np\nt\n \nW\ni\nn\nd\no\nw\n*\n.\n
+\n
+\n \n \n \n(\n*\nW\ni\nn\nd\no\nw\n*\n \n/\n \n*\nS\nc\nr\ni\np\nt\n \nW\ni\nn\nd\no\nw\n*\n \no\nr\n \nS\nh\no\nr\nt\nc\nu\nt\n \n*\nA\nl\nt\n \n+\n \nS\nh\ni\nf\nt\n \n+\n \n3\n*\n)\n
+\n
+\n2\n.\n \nT\ny\np\ne\n \nt\nh\ne\n \nn\na\nm\ne\n \no\nf\n \na\n \ns\nc\nr\ni\np\nt\n \n(\ns\ne\ne\n \n`\nM\ne\nt\nh\no\nd\ns\n \n<\n#\nm\ne\nt\nh\no\nd\ns\n>\n`\n_\n)\n \ni\nn\nt\no\n \nt\nh\ne\n \nw\ni\nn\nd\no\nw\n \na\nn\nd\n \nc\no\nn\nf\ni\nr\nm\n \nw\ni\nt\nh\n \n*\nE\nn\nt\ne\nr\n*\n.\n
+\n
+\n \n \n \n(\nE\na\nc\nh\n \n*\nE\nn\nt\ne\nr\n*\n \ni\nn\ns\ni\nd\ne\n \nt\nh\ne\n \n*\nS\nc\nr\ni\np\nt\n \nW\ni\nn\nd\no\nw\n*\n \nw\ni\nl\nl\n \nb\ne\n \ni\nn\nt\ne\nr\np\nr\ne\nt\ne\nd\n \na\ns\n \na\n
+\n \n \n \nc\no\nm\nm\na\nn\nd\n \nc\na\nl\nl\n.\n \nI\nf\n \nt\nh\ne\n \nc\nu\nr\nr\ne\nn\nt\n \nr\no\nw\n \nd\no\ne\ns\n \nn\no\nt\n \nc\no\nn\nt\na\ni\nn\n \na\n \nv\na\nl\ni\nd\n \ns\nc\nr\ni\np\nt\n
+\n \n \n \nn\na\nm\ne\n,\n \na\nn\n \ne\nr\nr\no\nr\n \nw\ni\nl\nl\n \nb\ne\n \np\nr\ni\nn\nt\ne\nd\n.\n)\n
+\n
+\nE\nx\nt\ne\nn\nd\ni\nn\ng\n
+\n=\n=\n=\n=\n=\n=\n=\n=\n=\n
+\n
+\nT\nh\ni\ns\n \np\na\nc\nk\na\ng\ne\n \nc\na\nn\n \ne\na\ns\ni\nl\ny\n \nb\ne\n \ne\nx\nt\ne\nn\nd\ne\nd\n \nb\ny\n \no\nt\nh\ne\nr\n \nc\no\nd\ne\n \nm\no\nd\nu\nl\ne\ns\n.\n
+\n
+\nS\ne\ne\n \nt\nh\ne\n \n`\nD\ne\nv\ne\nl\no\np\ne\nr\n \nG\nu\ni\nd\ne\n \n<\nD\ne\nv\ne\nl\no\np\ne\nr\n-\nG\nu\ni\nd\ne\n>\n`\n_\n \na\nn\nd\n \nt\nh\ne\n
+\n*\nE\nx\na\nm\np\nl\ne\n \nP\nl\nu\ng\ni\nn\n*\n \nc\no\nd\ne\n \ni\nn\n \nt\nh\ne\n \n*\ns\nr\nc\n*\n \nd\ni\nr\ne\nc\nt\no\nr\ny\n.\n
+\n
+\nD\ne\nb\nu\ng\ng\ni\nn\ng\n
+\n=\n=\n=\n=\n=\n=\n=\n=\n=\n
+\n
+\nI\nf\n \ny\no\nu\n \nn\ne\ne\nd\n \nt\no\n \nd\ne\nb\nu\ng\n \nt\nh\ne\n \nr\nu\nn\nt\ni\nm\ne\n \no\nf\n \na\nn\ny\n \nf\nu\nn\nc\nt\ni\no\nn\n \nf\nr\no\nm\n \nt\nh\ni\ns\n \nl\ni\nb\nr\na\nr\ny\n \no\nr\n
+\ny\no\nu\nr\n \no\nw\nn\n,\n \ny\no\nu\n \nc\na\nn\n \nu\ns\ne\n \nt\nh\ne\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nt\ni\nm\ne\nr\n(\ns\nt\nr\ni\nn\ng\n \nl\na\nb\ne\nl\n)\n \n\\n \n`\n \nm\ne\nt\nh\no\nd\n.\n
+\n
+\n1\n.\n \nS\nk\ni\np\np\ni\nn\ng\n \nt\nh\ne\n \n*\nl\na\nb\ne\nl\n*\n \np\na\nr\na\nm\ne\nt\ne\nr\n \nr\ne\ns\ne\nt\ns\n \nt\nh\ne\n \nt\ni\nm\ne\nr\n \nw\ni\nt\nh\no\nu\nt\n \no\nu\nt\np\nu\nt\n:\n:\n
+\n
+\n \n \n \n \n \n \n \nt\ni\nm\ne\nr\n(\n)\n;\n
+\n \n \n \n \n \n \n \n/\n/\n \nn\no\n \no\nu\nt\np\nu\nt\n
+\n
+\n2\n.\n \nT\no\n \ng\ne\nn\ne\nr\na\nt\ne\n \no\nu\nt\np\nu\nt\n,\n \np\na\ns\ns\n \na\n \nd\ne\ns\nc\nr\ni\np\nt\no\nr\n \nt\no\n \nt\nh\ne\n \n*\nl\na\nb\ne\nl\n*\n \np\na\nr\na\nm\ne\nt\ne\nr\n:\n:\n
+\n
+\n \n \n \n \n \n \n \nt\ni\nm\ne\nr\n(\n"\nT\nr\na\nn\ns\np\no\ns\ne\n \nS\nh\ne\ne\nt\n"\n)\n;\n
+\n \n \n \n \n \n \n \n/\n/\n \no\nu\nt\np\nu\nt\n:\n \n"\nT\nr\na\nn\ns\np\no\ns\ne\n \nS\nh\ne\ne\nt\n:\n \n1\n9\n \nm\ns\n"\n
+\n
+\nM\ne\nt\nh\no\nd\ns\n
+\n=\n=\n=\n=\n=\n=\n=\n=\n=\n
+\n
+\nA\nl\nl\n \nc\na\nl\nl\na\nb\nl\ne\n \nm\ne\nt\nh\no\nd\ns\n \nc\na\nn\n \nb\ne\n \nl\no\no\nk\ne\nd\n \nu\np\n \ni\nn\n \nt\nh\ne\n \nf\ni\nl\ne\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nm\na\ni\nn\n.\nc\n \n\\n \n`\n \na\nn\nd\n \nd\no\n \nn\no\nt\n
+\nr\ne\nq\nu\ni\nr\ne\n \na\nn\ny\n \np\na\nr\na\nm\ne\nt\ne\nr\ns\n \nt\no\n \nb\ne\n \np\na\ns\ns\ne\nd\n \nw\nh\ne\nn\n \nc\na\nl\nl\ni\nn\ng\n \nt\nh\ne\nm\n.\n
+\n
+\nH\ne\nl\np\ne\nr\n \nm\ne\nt\nh\no\nd\ns\n \na\nr\ne\n \ni\nn\n \nt\nh\ne\n \nh\ne\na\nd\ne\nr\n \nf\ni\nl\ne\ns\n \n(\n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \n*\n.\nh\n \n\\n \n`\n)\n \ni\nn\n \nt\nh\ne\n \nc\no\nr\nr\ne\ns\np\no\nn\nd\ni\nn\ng\n
+\ns\nu\nb\nf\no\nl\nd\ne\nr\ns\n.\n \nT\nh\ne\ny\n \nc\na\nn\n \ni\nn\n \np\nr\ni\nn\nc\ni\np\nl\ne\n \na\nl\ns\no\n \nb\ne\n \nc\na\nl\nl\ne\nd\n \nf\nr\no\nm\n \nt\nh\ne\n \n*\nS\nc\nr\ni\np\nt\n \nW\ni\nn\nd\no\nw\n*\n,\n
+\nh\no\nw\ne\nv\ne\nr\n,\n \ni\nn\n \nt\nh\ni\ns\n \nc\na\ns\ne\n \nt\nh\ne\n \nf\nu\nn\nc\nt\ni\no\nn\n \np\na\nr\na\nm\ne\nt\ne\nr\ns\n \nm\nu\ns\nt\n \nb\ne\n \np\na\ns\ns\ne\nd\n \ni\nm\nm\ne\nd\ni\na\nt\ne\nl\ny\n.\n
+\n
+\nD\na\nt\na\n \nH\na\nn\nd\nl\ni\nn\ng\n
+\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n
+\n
+\ni\nm\np\no\nr\nt\n
+\n^\n^\n^\n^\n^\n^\n
+\n
+\nA\nu\nt\no\nm\na\nt\ne\ns\n \nd\na\nt\na\n \ni\nm\np\no\nr\nt\n \nf\nr\no\nm\n \na\n \nv\na\nr\ni\ne\nt\ny\n \no\nf\n \ns\no\nu\nr\nc\ne\ns\n.\n \nT\nh\ne\n \ni\nm\np\no\nr\nt\n \nf\nu\nn\nc\nt\ni\no\nn\ns\n
+\nf\no\nr\n \ns\np\ne\nc\nt\nr\na\n,\n \n3\nD\n-\nm\na\np\ns\n \na\nn\nd\n \nX\nY\n-\n|\nl\na\nm\nb\nd\na\n|\n-\nI\n \nd\na\nt\na\n \ns\nu\np\np\no\nr\nt\n \np\nu\ns\nh\ni\nn\ng\n \nh\ne\na\nd\ne\nr\n \nl\ni\nn\ne\ns\n \nt\no\n \nt\nh\ne\n
+\nO\nr\ni\ng\ni\nn\nP\nr\no\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n \nu\ns\ne\nr\n \np\na\nr\na\nm\ne\nt\ne\nr\ns\n \nw\ni\nt\nh\n \nt\nh\ne\n \np\ns\ne\nu\nd\no\n-\ns\ny\nn\nt\na\nx\n
+\n*\nP\na\nr\na\nm\nN\na\nm\ne\n:\n{\nT\nA\nB\n}\nV\na\nl\nu\ne\n*\n.\n
+\n
+\n:\nu\nn\nd\ne\nr\nl\ni\nn\ne\n:\n`\nP\na\nr\na\nm\ne\nt\ne\nr\ns\n`\n
+\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n
+\n
+\n \n \n.\n.\n \nl\ni\ns\nt\n-\nt\na\nb\nl\ne\n:\n:\n
+\n \n \n \n \n \n:\nw\ni\nd\nt\nh\ns\n:\n \n3\n0\n \n7\n0\n
+\n \n \n \n \n \n:\nh\ne\na\nd\ne\nr\n-\nr\no\nw\ns\n:\n \n1\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n*\n*\nP\na\nr\na\nm\ne\nt\ne\nr\n*\n*\n
+\n \n \n \n \n \n \n \n-\n \n*\n*\nD\ne\ns\nc\nr\ni\np\nt\ni\no\nn\n*\n*\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nT\na\nr\ng\ne\nt\n \nW\no\nr\nk\nb\no\no\nk\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nN\na\nm\ne\n \no\nf\n \nt\nh\ne\n \nw\no\nr\nk\nb\no\no\nk\n \nt\no\n \na\np\np\ne\nn\nd\n \nt\nh\ne\n \ni\nm\np\no\nr\nt\ne\nd\n \nd\na\nt\na\n \nt\no\n.\n
+\n \n \n \n \n \n \n \n \n \nI\nf\n \nn\no\nt\n \ns\ne\nt\n,\n \nw\ni\nl\nl\n \nc\nr\ne\na\nt\ne\n \na\n \nn\ne\nw\n \nw\no\nr\nk\nb\no\no\nk\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nT\na\nr\ng\ne\nt\n \nW\no\nr\nk\ns\nh\ne\ne\nt\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nN\na\nm\ne\n \no\nf\n \nt\nh\ne\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n \nt\no\n \na\np\np\ne\nn\nd\n \nt\nh\ne\n \ni\nm\np\no\nr\nt\ne\nd\n \nd\na\nt\na\n
+\n \n \n \n \n \n \n \n \n \nt\no\n.\n \nI\nf\n \nn\no\nt\n \ns\ne\nt\n,\n \nw\ni\nl\nl\n \nc\nr\ne\na\nt\ne\n \na\n \nn\ne\nw\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nD\na\nt\na\n \nT\ny\np\ne\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nT\nh\ne\n \ns\no\nu\nr\nc\ne\n \nt\ny\np\ne\n \no\nf\n \nt\nh\ne\n \nd\na\nt\na\n \n(\ns\ne\ne\n \n*\nb\n*\n)\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nD\ne\nl\ni\nm\ni\nt\ne\nr\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nT\nh\ne\n \nc\no\nl\nu\nm\nn\n \nv\na\nl\nu\ne\n \nd\ne\nl\ni\nm\ni\nt\ne\nr\n \no\nf\n \nt\nh\ne\n \ns\no\nu\nr\nc\ne\n \nf\ni\nl\ne\n \n(\nu\ns\nu\na\nl\nl\ny\n
+\n \n \n \n \n \n \n \n \n \n*\nT\na\nb\n*\n,\n \ns\no\nm\ne\nt\ni\nm\ne\ns\n \n*\nW\nh\ni\nt\ne\ns\np\na\nc\ne\n*\n)\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nD\ne\nc\n.\n \nS\ne\np\na\nr\na\nt\no\nr\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nT\nh\ne\n \nd\ne\nc\ni\nm\na\nl\n \ns\ne\np\na\nr\na\nt\no\nr\n \no\nf\n \nt\nh\ne\n \ns\no\nu\nr\nc\ne\n \nf\ni\nl\ne\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nC\no\nn\ns\nt\na\nn\nt\n \nX\n-\nA\nx\ne\ns\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nI\nf\n \nc\nh\ne\nc\nk\ne\nd\n,\n \nr\ne\nm\no\nv\ne\ns\n \nt\nh\ne\n \n*\nX\n*\n-\nc\no\nl\nu\nm\nn\ns\n \no\nf\n \na\nl\nl\n \ni\nm\np\no\nr\nt\ne\nd\n
+\n \n \n \n \n \n \n \n \n \nf\ni\nl\ne\ns\n \ne\nx\nc\ne\np\nt\n \nt\nh\ne\n \nf\ni\nr\ns\nt\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nC\nr\ne\na\nt\ne\n \nS\np\na\nr\nk\nl\ni\nn\ne\ns\n?\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nI\nf\n \nc\nh\ne\nc\nk\ne\nd\n,\n \nc\nr\ne\na\nt\ne\ns\n \ns\np\na\nr\nk\nl\ni\nn\ne\ns\n \nf\no\nr\n \na\nl\nl\n \ni\nm\np\no\nr\nt\ne\nd\n
+\n \n \n \n \n \n \n \n \n \nd\na\nt\na\n \nc\no\nl\nu\nm\nn\ns\n.\n \n(\nU\ns\ne\n \nw\ni\nt\nh\n \nc\na\nu\nt\ni\no\nn\n,\n \nc\nr\ne\na\nt\ne\ns\n \nh\ne\na\nv\ny\n \nC\nP\nU\n \nl\no\na\nd\n!\n)\n
+\n
+\n:\nu\nn\nd\ne\nr\nl\ni\nn\ne\n:\n`\nD\na\nt\na\nt\ny\np\ne\ns\n`\n
+\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n
+\n
+\n \n \n.\n.\n \nl\ni\ns\nt\n-\nt\na\nb\nl\ne\n:\n:\n
+\n \n \n \n \n \n:\nw\ni\nd\nt\nh\ns\n:\n \n2\n5\n \n7\n5\n
+\n \n \n \n \n \n:\nh\ne\na\nd\ne\nr\n-\nr\no\nw\ns\n:\n \n1\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n*\n*\nD\na\nt\na\n \nT\ny\np\ne\n*\n*\n
+\n \n \n \n \n \n \n \n-\n \n*\n*\nD\ne\ns\nc\nr\ni\np\nt\ni\no\nn\n*\n*\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nS\np\ne\nc\nt\nr\na\n \nF\ni\nl\ne\ns\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nE\n.\ng\n.\n,\n \ns\np\ne\nc\nt\nr\na\n \nf\nr\no\nm\n \n*\nL\na\nb\nS\np\ne\nc\n*\n \no\nr\n \n*\nU\nV\nP\nr\no\nb\ne\n*\n.\n \nI\nm\np\no\nr\nt\ne\nd\n
+\n \n \n \n \n \n \n \n \n \nf\ni\nl\ne\n \nn\na\nm\ne\ns\n \nw\ni\nl\nl\n \nb\ne\n \nw\nr\ni\nt\nt\ne\nn\n \nt\no\n \nt\nh\ne\n \nc\no\nl\nu\nm\nn\n \nc\no\nm\nm\ne\nn\nt\ns\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \n3\nD\n-\nM\na\np\ns\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nE\n.\ng\n.\n,\n \nt\ni\nm\ne\n \nt\nr\na\nc\ne\ns\n \nf\nr\no\nm\n \n*\nL\na\nb\nS\np\ne\nc\n*\n,\n \np\ne\na\nk\n \nm\na\np\ns\n \nf\nr\no\nm\n \n*\nN\nT\n-\nM\nD\nT\n*\n \no\nr\n
+\n \n \n \n \n \n \n \n \n \nR\na\nm\na\nn\n \ni\nm\na\ng\ne\ns\n \ng\ne\nn\ne\nr\na\nt\ne\nd\n \nw\ni\nt\nh\n \nt\nh\ne\n \n*\nR\na\nm\na\nn\n \nT\no\no\nl\n \nS\ne\nt\n \n2\n.\n0\n*\n.\n \nT\nh\ne\n \nf\ni\nl\ne\n \ns\nt\nr\nu\nc\nt\nu\nr\ne\n
+\n \n \n \n \n \n \n \n \n \nm\nu\ns\nt\n \nb\ne\n \n*\nX\nY\n-\nI\n*\n \n.\n.\n.\n \nF\ni\nl\ne\n \nn\na\nm\ne\ns\n \na\nr\ne\n \nu\ns\ne\nd\n \na\ns\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n \nn\na\nm\ne\ns\n.\n
+\n \n \n \n \n \n \n \n \n \n*\nX\nY\n*\n-\nc\no\no\nr\nd\ni\nn\na\nt\ne\ns\n \na\nn\nd\n \no\nt\nh\ne\nr\n \na\nx\ne\ns\n \na\nr\ne\n \nw\nr\ni\nt\nt\ne\nn\n \nt\no\n \nt\nh\ne\n \nu\ns\ne\nr\n \np\na\nr\na\nm\ne\nt\ne\nr\ns\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \n4\nD\n-\nM\na\np\ns\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nE\n.\ng\n.\n,\n \nr\na\nw\n \nm\na\np\n \nd\na\nt\na\n \nf\nr\no\nm\n \n*\nN\nT\n-\nM\nD\nT\n*\n \n(\nX\nY\n-\n|\nl\na\nm\nb\nd\na\n|\n-\nI\n \n.\n.\n.\n)\n.\n \nF\ni\nl\ne\n \nn\na\nm\ne\ns\n
+\n \n \n \n \n \n \n \n \n \na\nr\ne\n \nu\ns\ne\nd\n \na\ns\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n \nn\na\nm\ne\ns\n.\n \n*\nX\nY\n*\n-\nc\no\no\nr\nd\ni\nn\na\nt\ne\ns\n \na\nr\ne\n \nw\nr\ni\nt\nt\ne\nn\n \nt\no\n \nt\nh\ne\n \nu\ns\ne\nr\n
+\n \n \n \n \n \n \n \n \n \np\na\nr\na\nm\ne\nt\ne\nr\ns\n.\n \nN\no\nt\ne\n \nt\nh\na\nt\n \n*\nN\nT\n-\nM\nD\nT\n*\n \nd\na\nt\na\n \nm\nu\ns\nt\n \nb\ne\n \ne\nx\np\no\nr\nt\ne\nd\n \nf\nr\no\nm\n \n*\nI\nm\na\ng\ne\n
+\n \n \n \n \n \n \n \n \n \nA\nn\na\nl\ny\ns\ni\ns\n*\n \na\ns\n \na\n \n*\nM\nA\nT\nL\nA\nB\n*\n \nf\ni\nl\ne\n \n(\n*\n\\n*\n.\nm\n*\n)\n!\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nT\nr\na\nc\nk\ns\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nX\nM\nL\n-\nF\ni\nl\ne\ns\n \ng\ne\nn\ne\nr\na\nt\ne\nd\n \nv\ni\na\n \n*\nI\nm\na\ng\ne\nJ\n \nT\nr\na\nc\nk\nM\na\nt\ne\n*\n \nc\no\nn\nt\na\ni\nn\ni\nn\ng\n \np\na\nr\nt\ni\nc\nl\ne\n
+\n \n \n \n \n \n \n \n \n \nt\nr\na\nc\nk\ni\nn\ng\n \ni\nn\nf\no\nr\nm\na\nt\ni\no\nn\n.\n \nM\ne\nt\na\nd\na\nt\na\n \n(\ne\n.\ng\n.\n,\n \n*\nt\ni\nm\ne\n \na\nx\ni\ns\n*\n \na\nn\nd\n \n*\nX\nY\n*\n-\nc\no\no\nr\nd\ni\nn\na\nt\ne\ns\n)\n
+\n \n \n \n \n \n \n \n \n \na\nr\ne\n \nw\nr\ni\nt\nt\ne\nn\n \nt\no\n \nt\nh\ne\n \nu\ns\ne\nr\n \np\na\nr\na\nm\ne\nt\ne\nr\ns\n.\n
+\n
+\nc\no\nr\nr\ne\nc\nt\n
+\n^\n^\n^\n^\n^\n^\n^\n
+\n
+\nM\na\nn\ni\np\nu\nl\na\nt\ne\ns\n \na\nl\nl\n \nd\na\nt\na\ns\ne\nt\ns\n \ni\nn\n \na\n \ns\ne\nl\ne\nc\nt\na\nb\nl\ne\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n \no\nf\n \nt\nh\ne\n \na\nc\nt\ni\nv\ne\n
+\nw\no\nr\nk\nb\no\no\nk\n.\n \nF\no\nr\n \ne\na\nc\nh\n \ns\ne\nl\ne\nc\nt\ne\nd\n \nm\ne\nt\nh\no\nd\n,\n \nt\nh\ne\n \nr\ne\ns\nu\nl\nt\ns\n \na\nr\ne\n \ns\nt\no\nr\ne\nd\n \ni\nn\n \na\n \nn\ne\nw\n
+\nw\no\nr\nk\ns\nh\ne\ne\nt\n,\n \nw\nh\ni\nc\nh\n \ni\ns\n \nt\nh\ne\nn\n \nu\ns\ne\nd\n \na\ns\n \nt\nh\ne\n \nd\na\nt\na\n \ns\no\nu\nr\nc\ne\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n \nf\no\nr\n \nt\nh\ne\n
+\ns\nu\nb\ns\ne\nq\nu\ne\nn\nt\n \nc\no\nr\nr\ne\nc\nt\ni\no\nn\n \nm\ne\nt\nh\no\nd\n.\n
+\n
+\n:\nu\nn\nd\ne\nr\nl\ni\nn\ne\n:\n`\nP\na\nr\na\nm\ne\nt\ne\nr\ns\n`\n \n(\nv\na\nr\ny\n \nd\ne\np\ne\nn\nd\ni\nn\ng\n \no\nn\n \nt\nh\ne\n \nc\nh\no\ns\ne\nn\n \nm\ne\nt\nh\no\nd\n)\n
+\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n
+\n
+\n \n \n.\n.\n \nl\ni\ns\nt\n-\nt\na\nb\nl\ne\n:\n:\n
+\n \n \n \n \n \n:\nw\ni\nd\nt\nh\ns\n:\n \n2\n0\n \n8\n0\n
+\n \n \n \n \n \n:\nh\ne\na\nd\ne\nr\n-\nr\no\nw\ns\n:\n \n1\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n*\n*\nP\na\nr\na\nm\ne\nt\ne\nr\n*\n*\n
+\n \n \n \n \n \n \n \n-\n \n*\n*\nD\ne\ns\nc\nr\ni\np\nt\ni\no\nn\n*\n*\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nD\na\nt\na\n \nS\no\nu\nr\nc\ne\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nD\nr\no\np\nd\no\nw\nn\n \nf\ni\ne\nl\nd\n \nt\no\n \ns\ne\nl\ne\nc\nt\n \nt\nh\ne\n \ns\no\nu\nr\nc\ne\n \nd\na\nt\na\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nW\no\nr\nk\ns\nh\ne\ne\nt\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nD\nr\no\np\nd\no\nw\nn\n \nf\ni\ne\nl\nd\n \nt\no\n \ns\ne\nl\ne\nc\nt\n \nt\nh\ne\n \nr\ne\nf\ne\nr\ne\nn\nc\ne\n \nd\na\nt\na\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n \n(\no\nn\nl\ny\n
+\n \n \n \n \n \n \n \n \n \ni\nn\n \ns\ne\nl\ne\nc\nt\ne\nd\n \nm\ne\nt\nh\no\nd\ns\n)\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nP\na\nr\na\nm\ne\nt\ne\nr\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nD\nr\no\np\nd\no\nw\nn\n \nf\ni\ne\nl\nd\n \nt\no\n \ns\ne\nl\ne\nc\nt\n \nt\nh\ne\n \nu\ns\ne\nr\n \np\na\nr\na\nm\ne\nt\ne\nr\n \nc\no\nn\nt\na\ni\nn\ni\nn\ng\n \nt\nh\ne\n
+\n \n \n \n \n \n \n \n \n \nr\ne\nf\ne\nr\ne\nn\nc\ne\n \nd\na\nt\na\n \n(\ni\nn\n \nt\nh\ne\n \nc\nu\nr\nr\ne\nn\nt\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n)\n \no\nr\n \nc\no\nn\nn\ne\nc\nt\ni\nn\ng\n \nt\nh\ne\n \nd\na\nt\na\n \na\nn\nd\n
+\n \n \n \n \n \n \n \n \n \nr\ne\nf\ne\nr\ne\nn\nc\ne\n \nw\no\nr\nk\ns\nh\ne\ne\nt\ns\n \n(\no\nn\nl\ny\n \ni\nn\n \ns\ne\nl\ne\nc\nt\ne\nd\n \nm\ne\nt\nh\no\nd\ns\n)\n.\n
+\n
+\n:\nu\nn\nd\ne\nr\nl\ni\nn\ne\n:\n`\nM\ne\nt\nh\no\nd\ns\n`\n \n(\ns\ne\nl\ne\nc\nt\ne\nd\n \nv\ni\na\n \nc\nh\ne\nc\nk\nb\no\nx\ne\ns\n \ni\nn\n \ni\nn\ni\nt\ni\na\nl\n \nd\ni\na\nl\no\ng\n)\n
+\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n
+\n
+\n \n \n.\n.\n \nl\ni\ns\nt\n-\nt\na\nb\nl\ne\n:\n:\n
+\n \n \n \n \n \n:\nw\ni\nd\nt\nh\ns\n:\n \n3\n7\n \n6\n3\n
+\n \n \n \n \n \n:\nh\ne\na\nd\ne\nr\n-\nr\no\nw\ns\n:\n \n1\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n*\n*\nM\ne\nt\nh\no\nd\n*\n*\n
+\n \n \n \n \n \n \n \n-\n \n*\n*\nD\ne\ns\nc\nr\ni\np\nt\ni\no\nn\n*\n*\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nM\na\ns\nk\ne\nd\n \nD\na\nt\na\n \nR\ne\nm\no\nv\na\nl\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nC\nl\ne\na\nr\ns\n \na\nl\nl\n \nc\ne\nl\nl\ns\n \no\nf\n \nt\nh\ne\n \ns\no\nu\nr\nc\ne\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n \nt\nh\na\nt\n \nh\na\nv\ne\n
+\n \n \n \n \n \n \n \n \n \nb\ne\ne\nn\n \n*\nm\na\ns\nk\ne\nd\n*\n \n(\ne\n.\ng\n.\n,\n \ni\nn\n \na\n \ng\nr\na\np\nh\n \nw\ni\nn\nd\no\nw\n)\n \na\nn\nd\n \nf\ni\nl\nl\ns\n \nt\nh\ne\nm\n \nw\ni\nt\nh\n \nm\ne\na\nn\n \nv\na\nl\nu\ne\ns\n
+\n \n \n \n \n \n \n \n \n \n(\na\nv\ne\nr\na\ng\ni\nn\ng\n \nw\ni\nn\nd\no\nw\n:\n \n1\n0\n \nd\na\nt\na\n \np\no\ni\nn\nt\ns\n)\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nB\na\nc\nk\ng\nr\no\nu\nn\nd\n \nS\nu\nb\nt\nr\na\nc\nt\ni\no\nn\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nS\nu\nb\nt\nr\na\nc\nt\ns\n \nr\ne\nf\ne\nr\ne\nn\nc\ne\n \nd\na\nt\na\n \nf\nr\no\nm\n \na\nl\nl\n \nd\na\nt\na\ns\ne\nt\ns\n.\n
+\n
+\n \n \n \n \n \n \n \n \n \nT\nh\ne\n \n*\nR\ne\nf\ne\nr\ne\nn\nc\ne\n*\n \nm\no\nd\ne\n \nu\ns\ne\ns\n \nr\ne\nf\ne\nr\ne\nn\nc\ne\n \ns\np\ne\nc\nt\nr\na\n \nc\no\nn\nn\ne\nc\nt\ne\nd\n \nv\ni\na\n \na\n \ns\ne\nl\ne\nc\nt\na\nb\nl\ne\n
+\n \n \n \n \n \n \n \n \n \nu\ns\ne\nr\n \np\na\nr\na\nm\ne\nt\ne\nr\n.\n
+\n
+\n \n \n \n \n \n \n \n \n \n*\n*\nP\na\nr\na\nm\ne\nt\ne\nr\ns\n:\n*\n*\n \n*\nW\no\nr\nk\ns\nh\ne\ne\nt\n*\n,\n \n*\nP\na\nr\na\nm\ne\nt\ne\nr\n*\n
+\n
+\n \n \n \n \n \n \n \n \n \nT\nh\ne\n \n*\nM\ne\nd\ni\na\nn\n*\n \nm\no\nd\ne\n \nu\ns\ne\ns\n \nt\nh\ne\n \nm\ne\nd\ni\na\nn\n \nv\na\nl\nu\ne\n \no\nf\n \nt\nh\ne\n \nu\ns\ne\nr\n \nd\ne\nf\ni\nn\ne\nd\n \ns\np\ne\nc\nt\nr\na\nl\n
+\n \n \n \n \n \n \n \n \n \ns\nu\nb\nr\ne\ng\ni\no\nn\n.\n
+\n
+\n \n \n \n \n \n \n \n \n \n*\n*\nP\na\nr\na\nm\ne\nt\ne\nr\ns\n:\n*\n*\n \n*\nS\nt\na\nr\nt\n*\n,\n \n*\nS\nt\no\np\n*\n
+\n
+\n \n \n \n \n \n \n \n \n \nT\nh\ne\n \n*\nC\no\nn\ns\nt\na\nn\nt\n*\n \nm\no\nd\ne\n \nu\ns\ne\ns\n \na\n \nf\ni\nx\ne\nd\n \nv\na\nl\nu\ne\n.\n
+\n
+\n \n \n \n \n \n \n \n \n \n*\n*\nP\na\nr\na\nm\ne\nt\ne\nr\ns\n:\n*\n*\n \n*\nV\na\nl\nu\ne\n*\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nS\np\ni\nk\ne\n \nR\ne\nm\no\nv\na\nl\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nA\nu\nt\no\nm\na\nt\ni\nc\na\nl\nl\ny\n \nr\ne\nm\no\nv\ne\ns\n \ns\np\ni\nk\ne\ns\n \nf\nr\no\nm\n \nt\nh\ne\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n.\n \nT\nh\ni\ns\n
+\n \n \n \n \n \n \n \n \n \nm\ne\nt\nh\no\nd\n \ni\ns\n \nb\na\ns\ne\nd\n \no\nn\n \nt\nh\ne\n \nW\nh\ni\nt\na\nk\ne\nr\n-\nH\na\ny\ne\nr\n \na\nl\ng\no\nr\ni\nt\nh\nm\n,\n \ns\ne\ne\n \n`\nC\nh\ne\nm\no\nl\na\nb\n
+\n \n \n \n \n \n \n \n \n \n2\n0\n1\n8\n \n<\nh\nt\nt\np\ns\n:\n/\n/\nd\nx\n.\nd\no\ni\n.\no\nr\ng\n/\n1\n0\n.\n1\n0\n1\n6\n/\nj\n.\nc\nh\ne\nm\no\nl\na\nb\n.\n2\n0\n1\n8\n.\n0\n6\n.\n0\n0\n9\n>\n`\n_\n_\n.\n
+\n
+\n \n \n \n \n \n \n \n \n \n*\n*\nP\na\nr\na\nm\ne\nt\ne\nr\ns\n:\n*\n*\n \n*\nZ\n-\nT\nh\nr\ne\ns\nh\no\nl\nd\n*\n,\n \n*\nA\nv\ne\nr\na\ng\ni\nn\ng\n \nW\ni\nd\nt\nh\n*\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nS\ne\nt\nu\np\n \nC\no\nr\nr\ne\nc\nt\ni\no\nn\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nA\np\np\nl\ni\ne\ns\n \na\n \ns\ne\nt\nu\np\n \nc\na\nl\ni\nb\nr\na\nt\ni\no\nn\n \nc\nu\nr\nv\ne\n \nt\no\n \nt\nh\ne\n \ns\no\nu\nr\nc\ne\n \nd\na\nt\na\n
+\n \n \n \n \n \n \n \n \n \nb\ny\n \nd\ni\nv\ni\ns\ni\no\nn\n.\n \nI\nf\n \nn\no\n \nr\ne\nf\ne\nr\ne\nn\nc\ne\n \nu\ns\ne\nr\n \nl\na\nb\ne\nl\n \ni\ns\n \ns\ne\nl\ne\nc\nt\ne\nd\n,\n \nt\nh\ni\ns\n \nm\ne\nt\nh\no\nd\n
+\n \n \n \n \n \n \n \n \n \nd\ne\nf\na\nu\nl\nt\ns\n \nt\no\n \nt\nh\ne\n \nf\ni\nr\ns\nt\n \nt\nw\no\n \nc\no\nl\nu\nm\nn\ns\n \no\nf\n \nt\nh\ne\n \nr\ne\nf\ne\nr\ne\nn\nc\ne\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n.\n
+\n
+\n \n \n \n \n \n \n \n \n \n*\n*\nP\na\nr\na\nm\ne\nt\ne\nr\ns\n:\n*\n*\n \n*\nW\no\nr\nk\ns\nh\ne\ne\nt\n,\n \nP\na\nr\na\nm\ne\nt\ne\nr\n*\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nF\ni\nl\nt\ne\nr\n \nC\no\nr\nr\ne\nc\nt\ni\no\nn\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nC\no\nr\nr\ne\nc\nt\ns\n \nt\nh\ne\n \ns\no\nu\nr\nc\ne\n \nd\na\nt\na\n \nw\ni\nt\nh\n \na\n \ns\ne\nt\n \no\nf\n \nn\ne\nu\nt\nr\na\nl\n
+\n \n \n \n \n \n \n \n \n \nd\ne\nn\ns\ni\nt\ny\n \nf\ni\nl\nt\ne\nr\n \nt\nr\na\nn\ns\nm\ni\ns\ns\ni\no\nn\n \nc\nu\nr\nv\ne\ns\n \nb\ny\n \nd\ni\nv\ni\ns\ni\no\nn\n.\n \nT\nh\ne\n \nt\nr\na\nn\ns\nm\ni\ns\ns\ni\no\nn\n \nd\na\nt\na\n \no\nf\n
+\n \n \n \n \n \n \n \n \n \nt\nh\ne\n \nf\ni\nl\nt\ne\nr\ns\n \nm\nu\ns\nt\n \nb\ne\n \na\nb\ns\no\nl\nu\nt\ne\n \nv\na\nl\nu\ne\ns\n.\n
+\n
+\n \n \n \n \n \n \n \n \n \n*\n*\nP\na\nr\na\nm\ne\nt\ne\nr\ns\n:\n*\n*\n \n*\nW\no\nr\nk\ns\nh\ne\ne\nt\n*\n,\n \n*\nP\na\nr\na\nm\ne\nt\ne\nr\n*\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nI\nn\nt\ne\ng\nr\na\nt\ni\no\nn\n \nC\no\nr\nr\ne\nc\nt\ni\no\nn\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nD\ni\nv\ni\nd\ne\ns\n \na\nl\nl\n \nd\na\nt\na\ns\ne\nt\ns\n \nb\ny\n \nt\nh\ne\n \ni\nn\nt\ne\ng\nr\na\nt\ni\no\nn\n \nt\ni\nm\ne\n
+\n \n \n \n \n \n \n \n \n \np\nr\no\nv\ni\nd\ne\nd\n \ni\nn\n \na\n \nu\ns\ne\nr\n \np\na\nr\na\nm\ne\nt\ne\nr\n \no\nf\n \nt\nh\ne\n \ns\no\nu\nr\nc\ne\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n.\n \nT\nh\ne\n \ns\ne\nl\ne\nc\nt\ne\nd\n \nu\ns\ne\nr\n
+\n \n \n \n \n \n \n \n \n \nl\na\nb\ne\nl\n \nm\nu\ns\nt\n \no\nn\nl\ny\n \nc\no\nn\nt\na\ni\nn\n \nn\nu\nm\ne\nr\ni\nc\na\nl\n \nd\na\nt\na\n!\n
+\n
+\n \n \n \n \n \n \n \n \n \n*\n*\nP\na\nr\na\nm\ne\nt\ne\nr\ns\n:\n*\n*\n \n*\nP\na\nr\na\nm\ne\nt\ne\nr\n*\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nJ\na\nc\no\nb\ni\na\nn\n \nT\nr\na\nn\ns\nf\no\nr\nm\na\nt\ni\no\nn\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nP\ne\nr\nf\no\nr\nm\ns\n \na\n \nJ\na\nc\no\nb\ni\na\nn\n \nT\nr\na\nn\ns\nf\no\nr\nm\na\nt\ni\no\nn\n \nt\no\n \nt\nh\ne\n
+\n \n \n \n \n \n \n \n \n \ne\nn\ne\nr\ng\ny\n \ns\np\na\nc\ne\n \no\nn\n \na\nl\nl\n \ns\no\nu\nr\nc\ne\n \nd\na\nt\na\ns\ne\nt\ns\n \n(\nC\na\nu\nt\ni\no\nn\n!\n \nN\no\nt\n \nt\no\n \nb\ne\n \nu\ns\ne\nd\n \nf\no\nr\n \nP\nL\nE\n \no\nr\n
+\n \n \n \n \n \n \n \n \n \na\nb\ns\no\nr\np\nt\ni\no\nn\n \nd\na\nt\na\n.\n)\n.\n
+\n
+\n \n \n \n \n \n \n \n \n \n*\n*\nP\na\nr\na\nm\ne\nt\ne\nr\ns\n*\n*\n:\n \n*\nn\no\nn\ne\n*\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nN\no\nr\nm\na\nl\ni\ns\na\nt\ni\no\nn\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nN\no\nr\nm\na\nl\ni\ns\ne\ns\n \na\nl\nl\n \ns\no\nu\nr\nc\ne\n \nd\na\nt\na\ns\ne\nt\ns\n \nb\ny\n \nd\ni\nv\ni\nd\ni\nn\ng\n \nt\nh\ne\nm\n \nb\ny\n
+\n \n \n \n \n \n \n \n \n \nt\nh\ne\ni\nr\n \nr\ne\ns\np\ne\nc\nt\ni\nv\ne\n \nm\na\nx\ni\nm\nu\nm\n \nv\na\nl\nu\ne\n.\n
+\n
+\n \n \n \n \n \n \n \n \n \n*\n*\nP\na\nr\na\nm\ne\nt\ne\nr\ns\n:\n*\n*\n \n*\nn\no\nn\ne\n*\n
+\n
+\na\nn\na\nl\ny\nz\ne\n
+\n^\n^\n^\n^\n^\n^\n^\n
+\n
+\nE\nx\ne\nc\nu\nt\ne\ns\n \ns\ni\nm\np\nl\ne\n \ns\np\ne\nc\nt\nr\no\ns\nc\no\np\ni\nc\n \na\nn\na\nl\ny\nt\ni\nc\ns\n \no\nn\n \nt\nh\ne\n \nc\nu\nr\nr\ne\nn\nt\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n.\n
+\n
+\n:\nu\nn\nd\ne\nr\nl\ni\nn\ne\n:\n`\nP\na\nr\na\nm\ne\nt\ne\nr\ns\n`\n
+\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n
+\n
+\n \n \n.\n.\n \nl\ni\ns\nt\n-\nt\na\nb\nl\ne\n:\n:\n
+\n \n \n \n \n \n:\nw\ni\nd\nt\nh\ns\n:\n \n2\n7\n \n7\n3\n
+\n \n \n \n \n \n:\nh\ne\na\nd\ne\nr\n-\nr\no\nw\ns\n:\n \n1\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n*\n*\nP\na\nr\na\nm\ne\nt\ne\nr\n*\n*\n
+\n \n \n \n \n \n \n \n-\n \n*\n*\nD\ne\ns\nc\nr\ni\np\nt\ni\no\nn\n*\n*\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nD\na\nt\na\ns\ne\nt\n \nN\na\nm\ne\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nT\nh\ne\n \nn\na\nm\ne\n \nt\nh\na\nt\n \nw\ni\nl\nl\n \na\np\np\ne\na\nr\n \ni\nn\n \nt\nh\ne\n \nl\no\nn\ng\n \nn\na\nm\ne\n \no\nf\n \nt\nh\ne\n \nr\ne\ns\nu\nl\nt\n
+\n \n \n \n \n \n \n \n \n \nc\no\nl\nu\nm\nn\n \ni\nn\n \nt\nh\ne\n \ne\nv\na\nl\nu\na\nt\ni\no\nn\n \ns\nh\ne\ne\nt\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nM\ne\nt\nh\no\nd\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nT\nh\ne\n \nm\na\nt\nh\ne\nm\na\nt\ni\nc\na\nl\n \ne\nv\na\nl\nu\na\nt\ni\no\nn\n \nm\ne\nt\nh\no\nd\n \nt\no\n \na\np\np\nl\ny\n \nt\no\n \nt\nh\ne\n \nd\na\nt\na\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nS\nk\ni\np\n \nA\nb\ns\nc\ni\ns\ns\na\ne\n?\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nI\nf\n \nc\nh\ne\nc\nk\ne\nd\n,\n \nd\no\ne\ns\n \nn\no\nt\n \ng\ne\nn\ne\nr\na\nt\ne\n \nn\ne\nw\n \na\nb\ns\nc\ni\ns\ns\na\n \ni\nn\n \nt\nh\ne\n
+\n \n \n \n \n \n \n \n \n \nr\ne\ns\nu\nl\nt\n \ns\nh\ne\ne\nt\n,\n \ne\n.\ng\n.\n,\n \ni\nf\n \nt\nh\ne\ny\n \nh\na\nv\ne\n \na\nl\nr\ne\na\nd\ny\n \nb\ne\ne\nn\n \ng\ne\nn\ne\nr\na\nt\ne\nd\n \nw\ni\nt\nh\n \nt\nh\ne\n \nl\na\ns\nt\n
+\n \n \n \n \n \n \n \n \n \nr\nu\nn\n \no\nf\n \nt\nh\ne\n \nm\ne\nt\nh\no\nd\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nX\n-\nA\nb\ns\nc\ni\ns\ns\na\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nT\nh\ne\n \nn\na\nm\ne\n \no\nf\n \nt\nh\ne\n \nu\ns\ne\nr\n \nl\na\nb\ne\nl\n \nt\nh\na\nt\n \nh\no\nl\nd\ns\n \nt\nh\ne\n \nd\na\nt\na\n
+\n \n \n \n \n \n \n \n \n \nr\ne\np\nr\ne\ns\ne\nn\nt\ni\nn\ng\n \nt\nh\ne\n \nn\ne\nw\n \n*\nX\n*\n \nv\na\nl\nu\ne\ns\n \no\nf\n \nt\nh\ne\n \ne\nv\na\nl\nu\na\nt\ni\no\nn\n \nr\ne\ns\nu\nl\nt\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nY\n-\nA\nb\ns\nc\ni\ns\ns\na\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nS\ne\ne\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nX\n-\nA\nb\ns\nc\ni\ns\ns\na\n \n\\n \n`\n.\n \nI\nf\n \ns\ne\nt\n \nt\no\n \n*\nn\no\nn\ne\n*\n,\n \nv\na\nl\nu\ne\ns\n \ni\nn\n \nt\nh\ne\n
+\n \n \n \n \n \n \n \n \n \nr\ne\ns\nu\nl\nt\n \ns\nh\ne\ne\nt\n \nw\ni\nl\nl\n \nb\ne\n \na\ns\ns\ni\ng\nn\ne\nd\n \n*\nY\n*\n,\n \ni\nf\n \ns\ne\nt\n,\n \nv\na\nl\nu\ne\ns\n
+\n \n \n \n \n \n \n \n \n \nw\ni\nl\nl\n \nb\ne\n \na\ns\ns\ni\ng\nn\ne\nd\n \n*\nZ\n*\n \n(\ne\n.\ng\n.\n,\n \nf\no\nr\n \nm\na\np\n \na\nn\na\nl\ny\ns\ni\ns\n)\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nX\n \nS\nt\na\nr\nt\n \nV\na\nl\nu\ne\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nT\nh\ne\n \nl\no\nw\ne\nr\n \nb\no\nu\nn\nd\n \no\nf\n \n*\nX\n*\n \nv\na\nl\nu\ne\ns\n \nt\no\n \ne\nv\na\nl\nu\na\nt\ne\n;\n \ni\nf\n \n*\n0\n*\n,\n \nw\ni\nl\nl\n
+\n \n \n \n \n \n \n \n \n \nd\ne\nf\na\nu\nl\nt\n \nt\no\n \nt\nh\ne\n \nf\ni\nr\ns\nt\n \nd\na\nt\na\n \nr\no\nw\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nX\n \nS\nt\no\np\n \nV\na\nl\nu\ne\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nT\nh\ne\n \nu\np\np\ne\nr\n \nb\no\nu\nn\nd\n \no\nf\n \n*\nX\n*\n \nv\na\nl\nu\ne\ns\n \nt\no\n \ne\nv\na\nl\nu\na\nt\ne\n;\n \ni\nf\n \n*\n0\n*\n,\n \nw\ni\nl\nl\n
+\n \n \n \n \n \n \n \n \n \nd\ne\nf\na\nu\nl\nt\n \nt\no\n \nt\nh\ne\n \nl\na\ns\nt\n \nd\na\nt\na\n \nr\no\nw\n.\n
+\n
+\n:\nu\nn\nd\ne\nr\nl\ni\nn\ne\n:\n`\nM\ne\nt\nh\no\nd\ns\n`\n
+\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n
+\n
+\n \n \n.\n.\n \nl\ni\ns\nt\n-\nt\na\nb\nl\ne\n:\n:\n
+\n \n \n \n \n \n:\nw\ni\nd\nt\nh\ns\n:\n \n2\n5\n \n7\n5\n
+\n \n \n \n \n \n:\nh\ne\na\nd\ne\nr\n-\nr\no\nw\ns\n:\n \n1\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n*\n*\nM\ne\nt\nh\no\nd\n*\n*\n
+\n \n \n \n \n \n \n \n-\n \n*\n*\nD\ne\ns\nc\nr\ni\np\nt\ni\no\nn\n*\n*\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nP\ne\na\nk\n \nP\no\ns\ni\nt\ni\no\nn\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nF\ni\nn\nd\ns\n \nt\nh\ne\n \np\no\ni\nn\nt\n \nw\ni\nt\nh\n \nt\nh\ne\n \nh\ni\ng\nh\ne\ns\nt\n \n*\nY\n*\n \nv\na\nl\nu\ne\n \ni\nn\n \nt\nh\ne\n \ng\ni\nv\ne\nn\n
+\n \n \n \n \n \n \n \n \n \nr\na\nn\ng\ne\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nM\na\ns\ns\n \nC\ne\nn\nt\nr\ne\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nC\na\nl\nc\nu\nl\na\nt\ne\ns\n \nt\nh\ne\n \nc\ne\nn\nt\nr\no\ni\nd\n \ni\nn\n \nt\nh\ne\n \ng\ni\nv\ne\nn\n \nr\na\nn\ng\ne\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nP\ne\na\nk\n \nI\nn\nt\ne\nn\ns\ni\nt\ny\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nR\ne\nt\nu\nr\nn\ns\n \nt\nh\ne\n \nh\ni\ng\nh\ne\ns\nt\n \n*\nY\n*\n \nv\na\nl\nu\ne\n \ni\nn\n \nt\nh\ne\n \ng\ni\nv\ne\nn\n \nr\na\nn\ng\ne\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nP\ne\na\nk\n \nA\nr\ne\na\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nS\nu\nm\nm\na\nr\ni\nz\ne\ns\n \na\nl\nl\n \n*\nY\n*\n \nv\na\nl\nu\ne\ns\n \ni\nn\n \nt\nh\ne\n \ng\ni\nv\ne\nn\n \nr\na\nn\ng\ne\n \n(\np\ns\ne\nu\nd\no\n-\na\nr\ne\na\n)\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nP\ne\na\nk\n \nF\nW\nH\nM\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nC\na\nl\nc\nu\nl\na\nt\ne\ns\n \nt\nh\ne\n \n*\nf\nu\nl\nl\n \nw\ni\nd\nt\nh\n \na\nt\n \nh\na\nl\nf\n \nm\na\nx\ni\nm\nu\nm\n*\n \nb\ny\n \nf\ni\nn\nd\ni\nn\ng\n \nt\nh\ne\n
+\n \n \n \n \n \n \n \n \n \n*\nP\ne\na\nk\n \nP\no\ns\ni\nt\ni\no\nn\n*\n \n*\nY\n*\n\\n \nm\na\nx\n \ni\nn\n \nt\nh\ne\n \ng\ni\nv\ne\nn\n \nr\na\nn\ng\ne\n \na\nn\nd\n \ni\nt\ne\nr\na\nt\ni\nn\ng\n \nt\no\n
+\n \n \n \n \n \n \n \n \n \nh\ni\ng\nh\ne\nr\n \na\nn\nd\n \nl\no\nw\ne\nr\n \n*\nX\n*\n \nv\na\nl\nu\ne\ns\n \nu\nn\nt\ni\nl\n \n*\nY\n*\n \n|\nl\nt\ne\nq\n|\n \n0\n.\n5\n \n|\nt\ni\nm\ne\ns\n|\n \n*\nY\n*\n\\n \nm\na\nx\n \ni\nn\n \nb\no\nt\nh\n
+\n \n \n \n \n \n \n \n \n \nd\ni\nr\ne\nc\nt\ni\no\nn\ns\n.\n
+\n
+\nm\na\np\n
+\n^\n^\n^\n
+\n
+\nT\nr\na\nn\ns\nf\no\nr\nm\ns\n \nt\nh\ne\n \nd\na\nt\na\ns\ne\nt\ns\n \ni\nn\n \nt\nh\ne\n \nc\nu\nr\nr\ne\nn\nt\nl\ny\n \na\nc\nt\ni\nv\ne\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n \nt\no\n \na\n \nd\ni\nf\nf\ne\nr\ne\nn\nt\n
+\nr\ne\np\nr\ne\ns\ne\nn\nt\na\nt\ni\no\nn\n \n(\ne\n.\ng\n.\n,\n \ng\ne\nn\ne\nr\na\nt\ne\n \n*\n3\nD\n-\nM\na\np\n*\n \nf\nr\no\nm\n \n*\nX\nY\nZ\n*\n \nc\no\nl\nu\nm\nn\ns\n)\n.\n
+\n
+\n:\nu\nn\nd\ne\nr\nl\ni\nn\ne\n:\n`\nP\na\nr\na\nm\ne\nt\ne\nr\ns\n`\n
+\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n
+\n
+\n \n \n.\n.\n \nl\ni\ns\nt\n-\nt\na\nb\nl\ne\n:\n:\n
+\n \n \n \n \n \n:\nw\ni\nd\nt\nh\ns\n:\n \n2\n0\n \n8\n0\n
+\n \n \n \n \n \n:\nh\ne\na\nd\ne\nr\n-\nr\no\nw\ns\n:\n \n1\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n*\n*\nP\na\nr\na\nm\ne\nt\ne\nr\n*\n*\n
+\n \n \n \n \n \n \n \n-\n \n*\n*\nD\ne\ns\nc\nr\ni\np\nt\ni\no\nn\n*\n*\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nM\ne\nt\nh\no\nd\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nD\nr\no\np\nd\no\nw\nn\n \nf\ni\ne\nl\nd\n \nt\no\n \ns\ne\nl\ne\nc\nt\n \nt\nh\ne\n \nd\na\nt\na\n \nc\no\nn\nv\ne\nr\ns\ni\no\nn\n \nm\ne\nt\nh\no\nd\n.\n
+\n
+\n
+\n:\nu\nn\nd\ne\nr\nl\ni\nn\ne\n:\n`\nM\ne\nt\nh\no\nd\ns\n`\n
+\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n
+\n
+\n \n \n.\n.\n \nl\ni\ns\nt\n-\nt\na\nb\nl\ne\n:\n:\n
+\n \n \n \n \n \n:\nw\ni\nd\nt\nh\ns\n:\n \n3\n0\n \n7\n0\n
+\n \n \n \n \n \n:\nh\ne\na\nd\ne\nr\n-\nr\no\nw\ns\n:\n \n1\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n*\n*\nM\ne\nt\nh\no\nd\n*\n*\n
+\n \n \n \n \n \n \n \n-\n \n*\n*\nD\ne\ns\nc\nr\ni\np\nt\ni\no\nn\n*\n*\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nX\nY\nZ\n-\nD\na\nt\na\n \nt\no\n \nM\na\nt\nr\ni\nx\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nT\nr\na\nn\ns\nf\no\nr\nm\ns\n \na\n \n*\nZ\n*\n \nd\na\nt\na\ns\ne\nt\n \ni\nn\nt\no\n \na\nn\n \n*\nX\nY\nZ\n*\n-\nM\na\np\n.\n \n*\nX\nY\n*\n
+\n \n \n \n \n \n \n \n \n \nd\na\nt\na\n \nc\na\nn\n \nb\ne\n \ne\nx\nt\nr\na\nc\nt\ne\nd\n \nf\nr\no\nm\n \nt\nh\ne\n \nc\no\nl\nu\nm\nn\n \nd\ne\ns\ni\ng\nn\na\nt\ni\no\nn\ns\n \no\nr\n \nf\nr\no\nm\n \nu\ns\ne\nr\n \ni\nn\np\nu\nt\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \n4\nD\n-\nL\ni\nn\ne\ns\nc\na\nn\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nE\nx\nt\nr\na\nc\nt\ns\n \na\n \nl\ni\nn\ne\n \ns\nc\na\nn\n \na\nl\no\nn\ng\n \no\nn\ne\n \na\nx\ni\ns\n \nf\nr\no\nm\n \na\nn\n \ni\nm\np\no\nr\nt\ne\nd\n
+\n \n \n \n \n \n \n \n \n \nX\nY\n-\n|\nl\na\nm\nb\nd\na\n|\n-\nI\n \nm\na\np\n \n(\ne\n.\ng\n.\n,\n \nf\nr\no\nm\n \n*\nN\nT\n-\nM\nD\nT\n*\n \no\nr\n \n*\nL\na\nb\nV\ni\ne\nw\n*\n)\n.\n
+\n
+\ni\nn\nt\ne\nr\np\no\nl\na\nt\ne\n
+\n^\n^\n^\n^\n^\n^\n^\n^\n^\n^\n^\n
+\n
+\nI\nn\nt\ne\nr\np\no\nl\na\nt\ne\ns\n \na\nl\nl\n \n*\nX\nY\n*\n-\nd\na\nt\na\ns\ne\nt\ns\n \ni\nn\n \nt\nh\ne\n \nc\nu\nr\nr\ne\nn\nt\nl\ny\n \na\nc\nt\ni\nv\ne\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n \no\nn\nt\no\n \na\n
+\nn\ne\nw\n \n*\nX\n*\n-\na\nx\ni\ns\n.\n \nT\nh\ne\n \nn\ne\nw\n \na\nx\ni\ns\n \nm\nu\ns\nt\n \nb\ne\n \ni\nn\nc\nl\nu\nd\ne\nd\n \ni\nn\n \nt\nh\ne\n \ns\na\nm\ne\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n.\n
+\n
+\n:\nu\nn\nd\ne\nr\nl\ni\nn\ne\n:\n`\nP\na\nr\na\nm\ne\nt\ne\nr\ns\n`\n
+\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n
+\n
+\n \n \n.\n.\n \nl\ni\ns\nt\n-\nt\na\nb\nl\ne\n:\n:\n
+\n \n \n \n \n \n:\nw\ni\nd\nt\nh\ns\n:\n \n2\n0\n \n8\n0\n
+\n \n \n \n \n \n:\nh\ne\na\nd\ne\nr\n-\nr\no\nw\ns\n:\n \n1\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n*\n*\nP\na\nr\na\nm\ne\nt\ne\nr\n*\n*\n
+\n \n \n \n \n \n \n \n-\n \n*\n*\nD\ne\ns\nc\nr\ni\np\nt\ni\no\nn\n*\n*\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nN\ne\nw\n \nX\n-\nA\nx\ni\ns\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nT\nh\ne\n \ns\no\nu\nr\nc\ne\n \nc\no\nl\nu\nm\nn\n \nc\no\nn\nt\na\ni\nn\ni\nn\ng\n \nt\nh\ne\n \nn\ne\nw\n \n*\nX\n*\n-\na\nx\ni\ns\n \nd\na\nt\na\n.\n
+\n
+\np\ne\na\nk\ns\n
+\n^\n^\n^\n^\n^\n
+\n
+\nC\no\nn\nv\ne\nn\ni\ne\nn\nc\ne\n \nm\ne\nt\nh\no\nd\n \nf\no\nr\n \np\ne\na\nk\n \nf\ni\nt\nt\ni\nn\ng\n \nt\nh\na\nt\n \nc\no\nl\nl\ne\nc\nt\ns\n \na\n \ns\ne\nl\ne\nc\nt\ne\nd\n \nc\no\nl\nu\nm\nn\n \nf\nr\no\nm\n
+\na\nl\nl\n \n*\nP\ne\na\nk\nP\nr\no\np\ne\nr\nt\ni\ne\ns\n\\n*\n*\n \nw\no\nr\nk\ns\nh\ne\ne\nt\ns\n \ni\nn\n \nt\nh\ne\n \nc\nu\nr\nr\ne\nn\nt\nl\ny\n \na\nc\nt\ni\nv\ne\n \nw\no\nr\nk\nb\no\no\nk\n.\n \nT\nh\ne\n
+\nd\na\nt\na\n \na\nr\ne\n \nc\no\nl\nl\ne\nc\nt\ne\nd\n \ni\nn\n \na\n \nn\ne\nw\n \ns\nh\ne\ne\nt\n,\n \nt\nr\na\nn\ns\np\no\ns\ne\nd\n \na\nn\nd\n \ns\no\nm\ne\n \nb\na\ns\ni\nc\n \ns\nt\na\nt\ni\ns\nt\ni\nc\ns\n
+\n(\nm\ne\na\nn\n \na\nn\nd\n \ns\nt\na\nn\nd\na\nr\nd\n \nd\ne\nv\ni\na\nt\ni\no\nn\n)\n \na\nr\ne\n \nc\na\nl\nc\nu\nl\na\nt\ne\nd\n.\n \nA\nl\nl\n \nr\ne\ns\nu\nl\nt\ns\n \na\nr\ne\n
+\na\nu\nt\no\n-\nu\np\nd\na\nt\ne\nd\n \ns\nu\nc\nh\n \nt\nh\na\nt\n \na\nd\nj\nu\ns\nt\nm\ne\nn\nt\ns\n \nt\no\n \ni\nn\nd\ni\nv\ni\nd\nu\na\nl\n \nf\ni\nt\nt\ni\nn\ng\ns\n \nw\ni\nl\nl\n \nd\ni\nr\ne\nc\nt\nl\ny\n
+\nb\ne\n \nr\ne\nf\nl\ne\nc\nt\ne\nd\n.\n
+\n
+\n:\nu\nn\nd\ne\nr\nl\ni\nn\ne\n:\n`\nP\na\nr\na\nm\ne\nt\ne\nr\ns\n`\n
+\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n
+\n
+\n \n \n.\n.\n \nl\ni\ns\nt\n-\nt\na\nb\nl\ne\n:\n:\n
+\n \n \n \n \n \n:\nw\ni\nd\nt\nh\ns\n:\n \n2\n5\n \n7\n5\n
+\n \n \n \n \n \n:\nh\ne\na\nd\ne\nr\n-\nr\no\nw\ns\n:\n \n1\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n*\n*\nP\na\nr\na\nm\ne\nt\ne\nr\n*\n*\n
+\n \n \n \n \n \n \n \n-\n \n*\n*\nD\ne\ns\nc\nr\ni\np\nt\ni\no\nn\n*\n*\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nN\na\nm\ne\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nT\nh\ne\n \nd\na\nt\na\ns\ne\nt\n \ni\nd\ne\nn\nt\ni\nf\ni\ne\nr\n \nu\ns\ne\nd\n \nt\no\n \nn\na\nm\ne\n \nt\nh\ne\n \nr\ne\ns\nu\nl\nt\n \ns\nh\ne\ne\nt\ns\n.\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nT\na\nr\ng\ne\nt\n \nC\no\nl\nu\nm\nn\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nT\nh\ne\n \ns\no\nu\nr\nc\ne\n \nc\no\nl\nu\nm\nn\n \nf\nr\no\nm\n \nt\nh\ne\n \n*\nP\ne\na\nk\nP\nr\no\np\ne\nr\nt\ni\ne\ns\n*\n \ns\nh\ne\ne\nt\n.\n
+\n
+\ns\ne\nt\nL\no\nw\ne\nr\nB\no\nu\nn\nd\n
+\n^\n^\n^\n^\n^\n^\n^\n^\n^\n^\n^\n^\n^\n
+\n
+\nR\ne\np\nl\na\nc\ne\ns\n \na\nl\nl\n \nv\na\nl\nu\ne\ns\n \ni\nn\n \nt\nh\ne\n \na\nc\nt\ni\nv\ne\n \nw\no\nr\nk\ns\nh\ne\ne\nt\n \ns\nm\na\nl\nl\ne\nr\n \nt\nh\na\nn\n \n*\nl\no\nw\ne\nr\nB\no\nu\nn\nd\n*\n
+\nw\ni\nt\nh\n \n*\n0\n*\n.\n
+\n
+\n*\nl\no\nw\ne\nr\nB\no\nu\nn\nd\n*\n \nd\ne\nf\na\nu\nl\nt\ns\n \nt\no\n \n*\n0\n*\n \ni\nf\n \no\nm\ni\nt\nt\ne\nd\n \n(\na\nl\nl\n \nn\ne\ng\na\nt\ni\nv\ne\n \nd\na\nt\na\n \na\nr\ne\n \ns\ne\nt\n \nt\no\n \n*\n0\n*\n)\n.\n
+\n
+\n:\nu\nn\nd\ne\nr\nl\ni\nn\ne\n:\n`\nP\na\nr\na\nm\ne\nt\ne\nr\ns\n`\n
+\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n"\n
+\n
+\n \n \n.\n.\n \nl\ni\ns\nt\n-\nt\na\nb\nl\ne\n:\n:\n
+\n \n \n \n \n \n:\nw\ni\nd\nt\nh\ns\n:\n \n2\n5\n \n7\n5\n
+\n \n \n \n \n \n:\nh\ne\na\nd\ne\nr\n-\nr\no\nw\ns\n:\n \n1\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n*\n*\nP\na\nr\na\nm\ne\nt\ne\nr\n*\n*\n
+\n \n \n \n \n \n \n \n-\n \n*\n*\nD\ne\ns\nc\nr\ni\np\nt\ni\no\nn\n*\n*\n
+\n
+\n \n \n \n \n \n*\n \n-\n \n:\nl\ni\nt\ne\nr\na\nl\n:\n`\n\\n \n \nl\no\nw\ne\nr\nB\no\nu\nn\nd\n \n(\n0\n)\n \n\\n \n`\n
+\n \n \n \n \n \n \n \n-\n \nT\nh\ni\ns\n \np\na\nr\na\nm\ne\nt\ne\nr\n \nm\nu\ns\nt\n \nb\ne\n \np\na\ns\ns\ne\nd\n \nw\nh\ne\nn\n \nc\na\nl\nl\ni\nn\ng\n \nt\nh\ne\n
+\n \n \n \n \n \n \n \n \n \nm\ne\nt\nh\no\nd\n,\n \nt\nh\ne\nr\ne\n \ni\ns\n \nn\no\n \nu\ns\ne\nr\n \nd\ni\na\nl\no\ng\n.\n
+\n
+\nM\ni\ns\nc\ne\nl\nl\na\nn\ne\no\nu\ns\n
+\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n-\n
+\n
+\nr\ne\nn\na\nm\ne\nW\nb\ns\n
+\n^\n^\n^\n^\n^\n^\n^\n^\n^\n
+\n
+\nR\ne\nn\na\nm\ne\ns\n \nt\nh\ne\n \n*\nS\nh\no\nr\nt\n \nN\na\nm\ne\n*\n \nf\ni\ne\nl\nd\n \no\nf\n \na\nl\nl\n \nw\no\nr\nk\nb\no\no\nk\ns\n \ni\nn\n \nt\nh\ne\n \nc\nu\nr\nr\ne\nn\nt\n \nf\no\nl\nd\ne\nr\n
+\nb\na\ns\ne\nd\n \no\nn\n \nt\nh\ne\ni\nr\n \n*\nL\no\nn\ng\n \nN\na\nm\ne\ns\n*\n \n(\ne\n.\ng\n.\n,\n \nt\no\n \ne\nn\na\nb\nl\ne\n \ns\no\nr\nt\ni\nn\ng\n \ni\nn\n \nt\nh\ne\n \n*\nH\no\nr\ni\nb\na\n
+\nF\nl\nu\no\nr\ne\ns\ns\ne\nn\nc\ne\n*\n \ns\no\nf\nt\nw\na\nr\ne\n)\n.\n
+\n
+\nr\ne\nd\nu\nc\ne\n
+\n^\n^\n^\n^\n^\n^\n
+\n
+\nR\ne\nd\nu\nc\ne\ns\n \nt\nh\ne\n \np\nr\no\nj\ne\nc\nt\n'\ns\n \nC\nP\nU\n \nl\no\na\nd\n \nb\ny\n \nd\ne\nl\ne\nt\ni\nn\ng\n \n(\n!\n)\n \na\nl\nl\n \ns\np\na\nr\nk\nl\ni\nn\ne\ns\n \ni\nn\n \nt\nh\ne\n
+\np\nr\no\nj\ne\nc\nt\n \na\nn\nd\n \nh\ni\nd\ni\nn\ng\n \na\nl\nl\n \nw\ni\nn\nd\no\nw\ns\n.\n
+\n
+\n.\n.\n \n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n \nD\ne\nf\ni\nn\ni\nt\ni\no\nn\ns\n \n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n#\n \n.\n.\n
+\n
+\n.\n.\n \ns\ne\nc\nt\nn\nu\nm\n:\n:\n
+\n \n \n \n \n:\nd\ne\np\nt\nh\n:\n \n3\n
+\n
+\n.\n.\n \nh\ne\na\nd\ne\nr\n:\n:\n
+\n
+\n\\nn\n
+\n \n \n \n.\n.\n \nl\ni\ns\nt\n-\nt\na\nb\nl\ne\n:\n:\n
+\n \n \n \n \n \n \n:\nw\ni\nd\nt\nh\n:\n \n1\n0\n0\n%\n
+\n \n \n \n \n \n \n:\nh\ne\na\nd\ne\nr\n-\nr\no\nw\ns\n:\n \n0\n
+\n
+\n \n \n \n \n \n \n*\n \n-\n \n.\n.\n \nr\ns\nt\n-\nc\nl\na\ns\ns\n:\n:\n \nh\ne\na\nd\ne\nr\nb\no\nd\ny\n-\ns\nu\np\n
+\n
+\n \n \n \n \n \n \n \n \n \n \n|\nt\ni\nt\nl\ne\n-\ns\nu\np\n|\n
+\n
+\n \n \n \n \n \n \n \n \n \n \n.\n.\n \nr\ns\nt\n-\nc\nl\na\ns\ns\n:\n:\n \nh\ne\na\nd\ne\nr\nb\no\nd\ny\n
+\n
+\n \n \n \n \n \n \n \n \n \n \n|\nt\ni\nt\nl\ne\n|\n
+\n
+\n.\n.\n \nf\no\no\nt\ne\nr\n:\n:\n
+\n
+\n\\nn\n
+\n \n \n \n.\n.\n \nl\ni\ns\nt\n-\nt\na\nb\nl\ne\n:\n:\n
+\n \n \n \n \n \n \n:\nw\ni\nd\nt\nh\n:\n \n1\n0\n0\n%\n
+\n \n \n \n \n \n \n:\nw\ni\nd\nt\nh\ns\n:\n \n8\n0\n \n2\n0\n
+\n \n \n \n \n \n \n:\nh\ne\na\nd\ne\nr\n-\nr\no\nw\ns\n:\n \n0\n
+\n
+\n \n \n \n \n \n \n*\n \n-\n \n.\n.\n \nr\ns\nt\n-\nc\nl\na\ns\ns\n:\n:\n \nf\no\no\nt\ne\nr\nb\no\nd\ny\n-\nl\ne\nf\nt\n
+\n
+\n \n \n \n \n \n \n \n \n \n \n|\nc\no\np\ny\n|\n \n2\n0\n1\n7\n-\n2\n0\n2\n2\n \nA\nl\ne\nx\na\nn\nd\ne\nr\n \nS\nc\nh\nm\ni\nt\nz\n-\nW\nu\nn\nd\ne\nr\nl\ni\nc\nh\n,\n \nU\nn\ni\nv\ne\nr\ns\ni\nt\ny\n \no\nf\n \nD\nu\ni\ns\nb\nu\nr\ng\n-\nE\ns\ns\ne\nn\n
+\n
+\n \n \n \n \n \n \n \n \n-\n \n.\n.\n \nr\ns\nt\n-\nc\nl\na\ns\ns\n:\n:\n \nf\no\no\nt\ne\nr\nb\no\nd\ny\n-\nr\ni\ng\nh\nt\n
+\n
+\n \n \n \n \n \n \n \n \n \n \n#\n#\n#\nP\na\ng\ne\n#\n#\n#\n \no\nf\n \n#\n#\n#\nT\no\nt\na\nl\n#\n#\n#\n
+\n
+\n.\n.\n \n|\n|\n \n \n \n \n \nr\ne\np\nl\na\nc\ne\n:\n:\n \nO\nr\ni\ng\ni\nn\nC\n \nS\np\ne\nc\nt\nr\na\nl\n \nA\nn\na\nl\ny\ns\ni\ns\n
+\n.\n.\n \n|\n|\n \n \nr\ne\np\nl\na\nc\ne\n:\n:\n \nU\ns\ne\nr\n \nG\nu\ni\nd\ne\n
+\n
+\n.\n.\n \n|\nt\ni\nt\nl\ne\n-\ns\nu\np\n|\n \n \nr\ne\np\nl\na\nc\ne\n:\n:\n \nU\ns\ni\nn\ng\n
+\n.\n.\n \n|\nt\ni\nt\nl\ne\n|\n \n \n \n \n \n \nr\ne\np\nl\na\nc\ne\n:\n:\n \nS\np\ne\nc\nt\nr\na\nl\n \nA\nn\na\nl\ny\ns\ni\ns\n \nw\ni\nt\nh\n \nO\nr\ni\ng\ni\nn\nC\n
+\n
+\n.\n.\n \n|\nc\no\np\ny\n|\n \n \n \nu\nn\ni\nc\no\nd\ne\n:\n:\n \nU\n+\n0\n0\n0\nA\n9\n \n.\n.\n \nC\nO\nP\nY\nR\nI\nG\nH\nT\n \nS\nI\nG\nN\n
+\n.\n.\n \n|\nt\ni\nm\ne\ns\n|\n \n \nu\nn\ni\nc\no\nd\ne\n:\n:\n \nU\n+\n0\n0\n0\nD\n7\n \n.\n.\n \nM\nU\nL\nT\nI\nP\nL\nI\nC\nA\nT\nI\nO\nN\n \nS\nI\nG\nN\n
+\n.\n.\n \n|\nl\na\nm\nb\nd\na\n|\n \nu\nn\ni\nc\no\nd\ne\n:\n:\n \nU\n+\n0\n0\n3\nB\nB\n \n.\n.\n \nG\nR\nE\nE\nK\n \nS\nM\nA\nL\nL\n \nL\nA\nM\nB\nD\nA\n
+\n.\n.\n \n|\nl\nt\ne\nq\n|\n \n \n \nu\nn\ni\nc\no\nd\ne\n:\n:\n \nU\n+\n0\n2\n2\n6\n4\n \n.\n.\n \nL\nE\nS\nS\n \nT\nH\nA\nN\n \nO\nR\n \nE\nQ\nU\nA\nL\n
