@@ -4,5 +4,5 @@ Welcome!
     :includehidden:
     :titlesonly:
 
-    "Developer Guide"
-    "User Guide"
+    Developer Guide
+    User Guide
