@@ -1,11 +1,13 @@
 Welcome to the Wiki.
 
-Feel yourself at home and visit the
+Feel yourself at home and take a look at the
 
-* `User Guide <User-Guide>`_ 
+* `User Guide <User-Guide>`_
 
-or
+  or
 
-* `Developer Guide <Developer-Guide>`_ 
+* `Developer Guide <Developer-Guide>`_
+
+You can also find ``pdf`` versions of the manuals in th releases or `here <https://github.com/sfadschm/OriginC-Spectral-Analysis/tree/create-wiki/docs/build>`_ 
 
  

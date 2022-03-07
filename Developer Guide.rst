@@ -1,4 +1,6 @@
- **Last Update:**  07.03.2022 (v1.2.2)
+ 
+
+**Last Update:**  07.03.2022 (v1.2.2)
 
 The *OriginC Spectral Analysis* package can easily be extended in
 functionality by installing plugin packages to *OriginPro*. The `GitHub
