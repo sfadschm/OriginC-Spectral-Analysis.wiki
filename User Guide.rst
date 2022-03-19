@@ -3,7 +3,7 @@
 
  
 
-**Last Update:** 07.03.2022 (v1.2.2)
+**Last Update:** 19.03.2022 (v1.2.3)
 
 This is an *OriginC* library providing several scripts for importing,
 handling, and evaluating spectroscopic data. No warranty is given for
